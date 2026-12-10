@@ -30,9 +30,9 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 - **Region:** Europe
 - **Location:** Online (FACEIT)
 - **Teams:** **24 teams** — 8 top-seeded teams receive a Playoff bye, and the remaining 16 play the Swiss Stage. All determined through open registration
-- **Entry Fee:** _TBD_ per team
-- **Payment:** Due immediately after registration submission
-- **Prize Pool:** _TBD_. See [Prize Pool](#prize-pool)
+- **Entry Fee:** $250 per team
+- **Payment:** $250 per team, due immediately after registration submission
+- **Prize Pool:** **$5,000 USD**. See [Prize Pool](#prize-pool)
 - **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
 - **Registration Opens:** December 23, 2026, 8:00 PM CET
 - **Registration Closes:** January 5, 2027, 8:00 PM CET — or earlier if all 24 slots are filled first
@@ -53,14 +53,14 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 
 ## Prize Pool
 
-**The Europe Season 1 prize pool is _TBD_** and will be announced before Swiss Round 1.
+**The Europe Season 1 prize pool is $5,000 USD**, paid to the top three.
 
 | Placement | Payout |
 |-----------|--------|
-| 1st | _TBD_ |
-| 2nd | _TBD_ |
-| 3rd | _TBD_ |
-| **Total** | _TBD_ |
+| 1st | **$3,000** |
+| 2nd | $1,500 |
+| 3rd | $500 |
+| **Total** | **$5,000** |
 
 - The prize pool **does not decrease** after it is announced. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 
@@ -223,7 +223,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 1. **Join the Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
 2. **Go to `📖┃eu-season-1-info`.** The registration form, the entry-fee payment method, and every signup announcement are posted in that channel
-3. **Submit the registration form** with your full roster, then pay the entry fee immediately. A slot is only held once registration **and** payment are complete
+3. **Submit the registration form** with your full roster, then pay the **$250** entry fee immediately. A slot is only held once registration **and** payment are complete
 4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
 
 Signups open **December 23, 2026 at 8:00 PM CET** and close **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
@@ -338,7 +338,7 @@ Platform, match settings, anti-cheat, roster and VRS integrity rules are **the s
 ### Field Size & Format
 
 - **NA Season 8:** 56 or 68 teams, round-robin groups, 32-team double elimination.
-- **Europe Season 1:** a fixed **24-team** field. Seeds 1–8 bye to Playoffs; seeds 9–24 play a **16-team, five-round Swiss Stage** (3 wins advance, 3 losses out), and **8 qualify** for a **16-team double-elimination bracket**.
+- **Europe Season 1:** a fixed **24-team** field with a **$250** entry fee and a **$5,000** prize pool. Seeds 1–8 bye to Playoffs; seeds 9–24 play a **16-team, five-round Swiss Stage** (3 wins advance, 3 losses out), and **8 qualify** for a **16-team double-elimination bracket**.
 
 ### Schedule
 

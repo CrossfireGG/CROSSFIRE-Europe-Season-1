@@ -69,7 +69,7 @@
   * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
 * 1.1.2 Crossfire GG Europe Season 1 is a VRS-aligned event. Registration opens **December 23, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 5, 2027, 8:00 PM CET**.
-* 1.1.3 Entry fee is **_TBD_ per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
+* 1.1.3 Entry fee is **$250 per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
 * 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Swiss Stage teams.
@@ -118,7 +118,7 @@
 * 2.1.1 **Tournament Type:** Tier 2, VRS-aligned, structured to maintain VRS competitive integrity.
 * 2.1.2 **Total Teams:** **24** — 16 Swiss Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
 * 2.1.3 **Total Matches:** **63** — 33 in the Swiss Stage and 30 in the Playoffs.
-* 2.1.4 **Prize Pool:** _TBD_; see Section 9.1.
+* 2.1.4 **Prize Pool:** **$5,000 USD**; see Section 9.1.
 * 2.1.5 **Platform:** All matches hosted on FACEIT.
 * 2.1.6 **Server Region:** Europe.
 
@@ -429,14 +429,14 @@
 
 ### 9.1 Prize Pool
 
-* 9.1.1 **The Europe Season 1 prize pool is _TBD_.** It is announced before Swiss Round 1.
+* 9.1.1 **The Europe Season 1 prize pool is $5,000 USD**, paid across three placements.
 
   | Placement | Payout |
   |-----------|--------|
-  | 1st | _TBD_ |
-  | 2nd | _TBD_ |
-  | 3rd | _TBD_ |
-  | **Total** | _TBD_ |
+  | 1st | **$3,000** |
+  | 2nd | $1,500 |
+  | 3rd | $500 |
+  | **Total** | **$5,000** |
 
 * 9.1.2 The prize pool does not decrease after it is announced. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 * 9.1.3 Final prize distribution will be published with the final brackets.
@@ -465,7 +465,7 @@ A: Round 1 is seeded (9 v 17, 10 v 18, and so on through 16 v 24). After that yo
 A: Every round has a two-day window. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET**. Swiss matches cannot leave their window, because the next round is paired from the results; see Sections 2.2.5 and 4.1.
 
 **Q: How big is the prize pool?**  
-A: _TBD_. It will be announced before Swiss Round 1 and does not go down afterward; see Section 9.1.
+A: **$5,000 USD**, paid to the top three — $3,000 / $1,500 / $500. It does not go down if teams withdraw or are disqualified; see Section 9.1.
 
 **Q: Do all players need a FACEIT account?**  
 A: Yes. FACEIT AC is mandatory for every player.
@@ -483,7 +483,7 @@ A: By European league division in the order **ECL > Advanced > Main > Intermedia
 A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
 
 **Q: How do we sign up?**  
-A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
 
 **Q: When does registration open and close?**  
 A: It opens **December 23, 2026 at 8:00 PM CET** and closes **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Seeding and Swiss Round 1 pairings are published before Round 1 opens on January 9.

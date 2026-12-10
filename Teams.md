@@ -198,7 +198,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 - ✅ FACEIT Anti-Cheat required for every player
 - ✅ No active VAC or platform bans on any player
 - ✅ Team captain designated from the starting lineup
-- ✅ Entry fee: _TBD_ per team
+- ✅ Entry fee: $250 per team
 - ✅ Payment due immediately after registration submission
 
 ---
@@ -213,7 +213,7 @@ The VRS (Valve Regional Standings) leaderboard is the official ranking system us
 
 ### Prize Pool
 
-The Europe Season 1 prize pool is _TBD_ and will be announced before Swiss Round 1. See [Prize Pool](README.md#prize-pool).
+The Europe Season 1 prize pool is **$5,000 USD**, paid $3,000 / $1,500 / $500 across the top three. See [Prize Pool](README.md#prize-pool).
 
 ### Team Status Updates
 
