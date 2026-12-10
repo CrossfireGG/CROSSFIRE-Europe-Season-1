@@ -1,0 +1,534 @@
+# Tournament Rules and Regulations
+
+**Crossfire GG Europe, Season 1**  
+**Region:** Europe  
+**Format:** Online Tier 2 CS2 Tournament (VRS-aligned)  
+**Dates:** January 9 – January 31, 2027  
+**Last Updated:** 12/09/2026
+
+---
+
+## Table of Contents
+
+1. [Registration Regulations](#1-registration-regulations)
+   - [1.1 Registration Payment/Fee](#11-registration-paymentfee)
+   - [1.2 Roster Submission Guidelines](#12-roster-submission-guidelines)
+   - [1.3 Roster Limitations](#13-roster-limitations)
+   - [1.4 Substitutions](#14-substitutions)
+2. [Tournament Format and Structure](#2-tournament-format-and-structure)
+   - [2.1 Tournament Overview](#21-tournament-overview)
+   - [2.2 Swiss Stage](#22-swiss-stage)
+   - [2.3 Playoff Stage](#23-playoff-stage)
+   - [2.4 Seeding and VRS](#24-seeding-and-vrs)
+   - [2.5 Playoff Seeding](#25-playoff-seeding)
+3. [Online Match Rules](#3-online-match-rules)
+   - [3.1 Platform Requirements](#31-platform-requirements)
+   - [3.2 Anti-Cheat](#32-anti-cheat)
+   - [3.3 Match Settings](#33-match-settings)
+   - [3.4 Map Veto](#34-map-veto)
+   - [3.5 Server Location](#35-server-location)
+   - [3.6 Camera Requirement](#36-camera-requirement)
+4. [Scheduling](#4-scheduling)
+   - [4.1 Match Scheduling](#41-match-scheduling)
+   - [4.2 Reschedules](#42-reschedules)
+   - [4.3 Punctuality and Forfeits](#43-punctuality-and-forfeits)
+5. [Technical Issues](#5-technical-issues)
+   - [5.1 Time-outs](#51-time-outs)
+   - [5.2 Disconnections](#52-disconnections)
+   - [5.3 Game Updates](#53-game-updates)
+   - [5.4 Internet/Connection Issues](#54-internetconnection-issues)
+6. [Broadcast and Media](#6-broadcast-and-media)
+   - [6.1 Player Streaming](#61-player-streaming)
+   - [6.2 Community Broadcasting](#62-community-broadcasting)
+   - [6.3 CSTV Access](#63-cstv-access)
+   - [6.4 Broadcast Rights](#64-broadcast-rights)
+   - [6.5 Co-Streaming](#65-co-streaming)
+7. [Penalties](#7-penalties)
+   - [7.1 Cheating and Third-Party Software](#71-cheating-and-third-party-software)
+   - [7.2 Exploits and Illegal Actions](#72-exploits-and-illegal-actions)
+   - [7.3 Communication Violations](#73-communication-violations)
+   - [7.4 Stream Sniping](#74-stream-sniping)
+   - [7.5 Betting Violations](#75-betting-violations)
+   - [7.6 Repetitive Issues](#76-repetitive-issues)
+8. [Tournament Administration](#8-tournament-administration)
+   - [8.1 Admin Authority](#81-admin-authority)
+   - [8.2 Admin Communication](#82-admin-communication)
+   - [8.3 Protests and Appeals](#83-protests-and-appeals)
+9. [Prizes](#9-prizes)
+   - [9.1 Prize Pool](#91-prize-pool)
+   - [9.2 Prize Distribution](#92-prize-distribution)
+10. [Frequently Asked Questions](#10-frequently-asked-questions)
+
+---
+
+## 1. Registration Regulations
+
+### 1.1 Registration Payment/Fee
+
+* 1.1.1 All teams must register through the official Crossfire registration form.
+  * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
+  * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
+* 1.1.2 Crossfire GG Europe Season 1 is a VRS-aligned event. Registration opens **December 23, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 5, 2027, 8:00 PM CET**.
+* 1.1.3 Entry fee is **_TBD_ per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
+* 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
+* 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
+* 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Swiss Stage teams.
+  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list** and its entry fee is refunded, as an exception to Section 1.1.3. Reserve teams are brought in, in order, to replace withdrawals before Swiss Round 1 pairings are published.
+  * 1.1.6.2 If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Swiss Round 1.
+
+### 1.2 Roster Submission Guidelines
+
+* 1.2.1 During registration, teams must submit five starting players and designate a team captain from that starting lineup.
+  * 1.2.1.1 **Five-player reference roster:** For Non-VRS teams, this consists of their five original registered starters. For VRS-matched teams, this consists of the five players listed on their matched VRS Europe roster in the **January 4, 2027 publication**. Teams must field at least three players from their applicable reference roster for the entirety of every match, including Playoffs. The qualifying three may differ between matches; teams do not designate three fixed core players.
+  * 1.2.1.2 Team captains may request a captain role transfer at any time, but the new captain must be a registered player on the team's official roster.
+* 1.2.2 Teams must provide complete roster information including all player names, Steam IDs, and FACEIT profiles.
+* 1.2.3 All teams must meet eligibility requirements:
+  * A **majority (3 out of 5) of a team's starting players must reside in Europe**.
+    * Eligible countries and territories include: Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Hungary, Iceland, Ireland, Israel, Italy, Kazakhstan, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom, Vatican City.
+  * **All** players must not have active VAC bans or platform bans.
+  * **All** players must have FACEIT Anti-Cheat installed.
+  * All players must be able to connect to European servers with a stable connection.
+
+### 1.3 Roster Limitations
+
+* 1.3.1 Maximum roster size: **8 players total** (5 starters, 2 substitutes, 1 coach).
+* 1.3.2 **Non-VRS teams** must field at least three of their five original registered starters. **VRS-matched teams** must field at least three of the five players listed on their matched VRS Europe roster in the **January 4, 2027 publication**. This requirement applies for the entirety of every match, including Playoffs.
+* 1.3.3 **Team coaches are permitted to substitute** as players, provided they are listed on the official roster prior to match start and meet all eligibility requirements.
+* 1.3.4 **No multi-accounting** is allowed. Violations result in immediate disqualification.
+* 1.3.5 **Roster changes:**
+  * **Swiss Stage:** Allowed at any time, subject to admin approval. Roster changes do not alter the applicable five-player reference roster defined in Section 1.2.1.1.
+  * **Playoff Stage:** Teams may make a maximum of **2 substitute roster changes total per team** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player in either substitute slot counts as one change. Replacing both substitute players counts as two changes.
+  * Using a substitute who is already registered on the official roster **does not count as a substitute roster change**.
+  * The applicable five-player reference roster remains fixed throughout the tournament. Any three of those five players may satisfy the match requirement; the same three are not required across matches.
+  * **VRS-matched teams** must maintain at least three players from their matched **January 4, 2027** VRS roster on their official tournament roster throughout the tournament and field at least three of those five players for the entirety of every match. Falling below three snapshot players on the official roster results in disqualification. Approved roster changes and substitutions do not waive these requirements.
+  * No roster change may cause a team to fall below the residency requirement in Section 1.2.3.
+
+### 1.4 Substitutions
+
+* 1.4.1 **Between matches:** Teams may use registered substitutes for any reason, provided the lineup fields at least three players from the applicable five-player reference roster defined in Section 1.2.1.1. Using an already registered substitute **does not count as a roster change**. During Playoffs, teams may make a maximum of **2 changes total to the Sub 1 / Sub 2 roster slots**, subject to admin approval; see Section 1.3.5.
+* 1.4.2 **During a match or between maps:** Substitutions are permitted only in the event of a **verifiable emergency**, subject to admin approval.
+* 1.4.3 Teams must contact an admin immediately via Discord ticket for emergency substitutions.
+
+---
+
+## 2. Tournament Format and Structure
+
+### 2.1 Tournament Overview
+
+* 2.1.1 **Tournament Type:** Tier 2, VRS-aligned, structured to maintain VRS competitive integrity.
+* 2.1.2 **Total Teams:** **24** — 16 Swiss Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
+* 2.1.3 **Total Matches:** **63** — 33 in the Swiss Stage and 30 in the Playoffs.
+* 2.1.4 **Prize Pool:** _TBD_; see Section 9.1.
+* 2.1.5 **Platform:** All matches hosted on FACEIT.
+* 2.1.6 **Server Region:** Europe.
+
+### 2.2 Swiss Stage
+
+* 2.2.1 **Format:** 16-team Swiss, five rounds. Seeds 9–24 play the Swiss Stage; seeds 1–8 bye to the Playoffs.
+* 2.2.2 **Match Type:** All Swiss matches are Best-of-3 (BO3).
+* 2.2.3 **Advancement and Elimination:** A team that reaches **3 match wins advances** to the Playoffs. A team that reaches **3 match losses is eliminated**. **8 teams qualify.**
+* 2.2.4 **Duration:** Saturday, January 9 – Monday, January 18, 2027.
+* 2.2.5 **Round Windows:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
+
+  | Round | Window | Default Day | Matches |
+  |-------|--------|-------------|---------|
+  | Swiss Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
+  | Swiss Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
+  | Swiss Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
+  | Swiss Round 4 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 | 6 |
+  | Swiss Round 5 | Sunday, January 17 – Monday, January 18 | Monday, January 18 | 3 |
+
+* 2.2.6 **Completion Deadline:** Every Swiss match must be finished inside its own round window. Because each round is paired from the results of the round before it, a Swiss match **cannot be moved outside its round window**.
+* 2.2.7 **Swiss Pairing:**
+  * 2.2.7.1 **Round 1:** seeded pairing by pre-season seed (Section 2.4.5) — **9 v 17, 10 v 18, 11 v 19, 12 v 20, 13 v 21, 14 v 22, 15 v 23, 16 v 24**.
+  * 2.2.7.2 **Rounds 2–5:** teams are paired only against teams with the **same win–loss record**. Inside each record group, teams are ranked by **Buchholz score**, then by pre-season seed, and the highest-ranked team plays the lowest-ranked team, the second-highest plays the second-lowest, and so on.
+  * 2.2.7.3 **Buchholz score** is the sum of the current match-win minus match-loss differences of every opponent a team has played in the Swiss Stage.
+  * 2.2.7.4 **No rematches.** Two teams never meet twice in the Swiss Stage. If the pairing in 2.2.7.2 would cause a rematch, the next-lowest-ranked team in the same record group that avoids it is used instead.
+  * 2.2.7.5 Pairings for each round are published once every match of the previous round is complete.
+* 2.2.8 **Playoff Seeds and Bracket:** Published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19, 2027; see Section 2.5.
+
+### 2.3 Playoff Stage
+
+* 2.3.1 **Format:** 16-Team Double Elimination Bracket.
+* 2.3.2 **Composition:** 8 teams qualified from the Swiss Stage + 8 top-seeded teams that received a Playoff bye.
+* 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
+* 2.3.4 **Duration:** January 19 – January 31, 2027.
+* 2.3.5 **Grand Final:** There is **no bracket reset**. The Upper Bracket champion begins the Grand Final with a 1-0 map advantage; see Section 3.4.
+* 2.3.6 Each playoff match is played on its **default day** unless both teams agree on another time inside the round window. Reschedules inside the window require admin approval.
+* 2.3.7 **Roster note:** Teams may make a maximum of **2 substitute roster changes total** during Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval; see Sections 1.3.5 and 1.4.1. Using an already registered substitute does not count toward this limit. Teams must field at least three players from their applicable fixed five-player reference roster for the entirety of every match.
+* 2.3.8 **UB Final Early Option:** The UB Final may be moved forward to **Thursday, January 28, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
+* 2.3.9 **Playoff Schedule:** All dates are 2027. Two-day windows default to day 2. Finals weekend is played on fixed single days.
+
+  | Round | Window | Default Day |
+  |-------|--------|-------------|
+  | UB Round of 16 | Tuesday, January 19 – Wednesday, January 20 | Wednesday, January 20 |
+  | UB Quarterfinals + LB Round 1 | Thursday, January 21 – Friday, January 22 | Friday, January 22 |
+  | UB Semifinals + LB Round 2 | Saturday, January 23 – Sunday, January 24 | Sunday, January 24 |
+  | LB Round 3 | Monday, January 25 – Tuesday, January 26 | Tuesday, January 26 |
+  | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
+  | UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
+  | LB Final | **Saturday, January 30** | Saturday, January 30 |
+  | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
+
+* 2.3.10 **Bracket Flow:**
+  * UB Round of 16 losers (8) play **LB Round 1**.
+  * LB Round 1 winners (4) play the UB Quarterfinal losers (4) in **LB Round 2**.
+  * LB Round 2 winners (4) play each other in **LB Round 3**.
+  * LB Round 3 winners (2) play the UB Semifinal losers (2) in **LB Round 4**.
+  * LB Round 4 winners (2) play each other in **LB Round 5**.
+  * The LB Round 5 winner plays the UB Final loser in the **LB Final**.
+  * The LB Final winner plays the UB Final winner in the **Grand Final**.
+
+### 2.4 Seeding and VRS
+
+* 2.4.1 Seeding will incorporate Valve Regional Standings (VRS) as a priority for VRS-eligible teams, using the fixed VRS Europe publication dated **January 4, 2027**.
+  * 2.4.1.1 A team is VRS-matched when at least three of its five registered starters appear on the same five-player roster in the **January 4, 2027 VRS publication**. Substitutes are not counted for initial VRS matching. That matched five-player VRS roster becomes the team's fixed reference roster for the match requirements in Section 1.2.1.1.
+* 2.4.2 **Seeding Priority:**
+  1. Teams with VRS ranking seeded first by VRS rank. The top 8 VRS-seeded teams receive a bye directly to the Playoffs and do not play the Swiss Stage.
+  2. Remaining teams seeded by their European ESEA League division in the following order: **ECL > Advanced > Main > Intermediate > Open > New Team**.
+  3. Within the same division, teams will be ordered by their league win/loss record. Where teams have played different numbers of matches, win percentage will be used.
+  4. Ties or teams without a comparable league record will be evaluated using documented competitive results. The basis for any such seeding decision will be published with the final seeding list.
+* 2.4.3 Seeds 9–24 enter the Swiss Stage and are paired in Round 1 as set out in Section 2.2.7.1.
+* 2.4.4 Final seeding list will be publicly posted before Swiss Round 1 begins.
+* 2.4.5 **Pre-season seed** means a team's position on the Section 2.4 seeding list as published before Swiss Round 1. It is used for Swiss pairing and as the final tiebreaker for Playoff seeding in Section 2.5.
+
+### 2.5 Playoff Seeding
+
+* 2.5.1 **Playoff Field:** 16 teams — the 8 Playoff bye teams and the 8 Swiss qualifiers. Playoff seeds determine the UB Round of 16 pairings.
+* 2.5.2 **Seed Bands:**
+  1. **Seeds 1–8:** the 8 Playoff bye teams, ordered by pre-season seed (Section 2.4.5).
+  2. **Seeds 9–16:** the 8 Swiss qualifiers.
+* 2.5.3 **Ordering of Swiss qualifiers:**
+  1. Swiss record — **3–0** above **3–1** above **3–2**.
+  2. Buchholz score (Section 2.2.7.3).
+  3. Round difference across all Swiss matches.
+  4. Pre-season seed (Section 2.4.5).
+* 2.5.4 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9. Every UB Round of 16 match is a Playoff bye team against a Swiss qualifier.
+* 2.5.5 **Publication:** Playoff seeds and the bracket are published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19, 2027.
+* 2.5.6 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
+
+---
+
+## 3. Online Match Rules
+
+### 3.1 Platform Requirements
+
+* 3.1.1 All matches and servers hosted on **FACEIT platform**.
+* 3.1.2 All players required to have a **FACEIT Account**.
+* 3.1.3 Standings, matches, and brackets maintained through **FACEIT Bracket**.
+
+### 3.2 Anti-Cheat
+
+* 3.2.1 **FACEIT Anti-Cheat is mandatory** for all Crossfire matches.
+* 3.2.2 Matches will not start if a player does not have anti-cheat enabled.
+* 3.2.3 Players must run FACEIT AC during all matches. Failure results in **match forfeit**.
+* 3.2.4 Players with **active VAC bans or platform bans** are ineligible.
+* 3.2.5 If a player is banned mid-season, **all their team's results may be subject to forfeiture** at admin discretion.
+
+### 3.3 Match Settings
+
+* 3.3.1 **Freeze Time:** 20 seconds.
+* 3.3.2 **Round Time:** 1:55 minutes.
+* 3.3.3 **Regulation Start Money:** $800.
+* 3.3.4 **Match Format:** MR12/3.
+* 3.3.5 **Overtime:** MR6 with $12,500 start money, continue sides.
+
+### 3.4 Map Veto
+
+* 3.4.1 **BO3 Veto Format:** A removes → B removes → A picks → B picks → A removes → B removes → Decider.
+* 3.4.2 **Map vetoes are required to start 30 minutes before the scheduled match time.** Failure to attend will result in maps being banned and picked at random for the team or teams not present.
+* 3.4.3 **BO5 Grand Final Veto Format:** A removes → B removes → A picks → B picks → A picks → B picks → Remaining map.
+* 3.4.4 In the Grand Final, the remaining unpicked map is awarded to the **Upper Bracket winner as its automatic map advantage**. This map is **not played**.
+* 3.4.5 The Upper Bracket winner begins the Grand Final with a **1–0 series lead**. The four picked maps are played in the order selected, and the first team to reach **3 total map wins**, including the awarded map advantage, wins the Grand Final.
+* 3.4.6 The higher-seeded team chooses whether to act first or second in the map veto. Team A is the team acting first, and Team B is the team acting second. In the Swiss Stage, the higher-seeded team is the team with the better pre-season seed. This applies to both BO3 matches and the BO5 Grand Final.
+
+### 3.5 Server Location
+
+* 3.5.1 All servers located in **Europe**.
+* 3.5.2 All players must be able to connect to European servers with stable connection.
+
+### 3.6 Camera Requirement
+
+* 3.6.1 **VRS Integrity Rule:** Players must have a working camera setup available upon request.
+* 3.6.2 Admins may request players to turn on cameras at any time during matches for integrity verification, especially in VRS-eligible matches.
+
+---
+
+## 4. Scheduling
+
+### 4.1 Match Scheduling
+
+* 4.1.1 **Swiss Stage:** Teams may play each Swiss match at any agreed time inside its two-day round window. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.5.
+* 4.1.2 **Default Match Time:** 8:00 PM CET.
+* 4.1.3 All times displayed in **Central European Time (CET)**.
+* 4.1.4 Matches must be scheduled and played between **12:00 PM and 2:00 AM CET the following morning**, unless otherwise approved by Crossfire administration. This daily scheduling window does not extend any round deadline or the tournament's announced end date.
+* 4.1.5 **Playoff Stage:** Matches are played within their round window, on the default day for the round unless both teams agree on another time inside that window. Finals weekend (January 29 – 31) is played on fixed single days. See Sections 2.3.8 and 2.3.9.
+
+### 4.2 Reschedules
+
+* 4.2.1 All reschedule requests must be sent via **match chat** in Discord server.
+* 4.2.2 **Swiss Stage:** Matches can be rescheduled to any time inside their own two-day round window with mutual team agreement. Swiss matches cannot be moved outside their round window; see Section 2.2.6.
+* 4.2.3 **Playoff Stage:** Reschedules permitted within the round window with **admin approval**. The UB Final may be moved forward to **Thursday, January 28**; see Section 2.3.8.
+* 4.2.4 **Teams are prohibited from requesting any match rescheduling changes within five (5) hours of the scheduled match start time.**
+
+### 4.3 Punctuality and Forfeits
+
+* 4.3.1 Teams must have **5 players on server within 15 minutes** of scheduled start time.
+* 4.3.2 Failure to field 5 players results in **forfeit**.
+* 4.3.3 **Forfeit Rule:** Any match not played within the scheduled round window without approved rescheduling will be recorded as a **forfeit loss**.
+* 4.3.4 Failure to attend the map veto 30 minutes before the scheduled match time results in random bans and picks on that team's behalf; see Section 3.4.2.
+
+---
+
+## 5. Technical Issues
+
+### 5.1 Time-outs
+
+* 5.1.1 **Technical Timeouts:** 1 per team (up to 15 minutes).
+* 5.1.2 **Tactical Timeouts:** 3 per team (30 seconds each).
+
+### 5.2 Disconnections
+
+* 5.2.1 Teams must pause immediately if player disconnects due to technical issues.
+
+### 5.3 Game Updates
+
+* 5.3.1 After CS2 update, teams must **pause match** and contact admin.
+
+### 5.4 Internet/Connection Issues
+
+* 5.4.1 After ISP outage or connection issue, teams must **pause** and contact admin.
+
+---
+
+## 6. Broadcast and Media
+
+### 6.1 Player Streaming
+
+* 6.1.1 Players may stream their own POV of Crossfire Europe Season 1 matches, subject to the requirements below and admin discretion.
+* 6.1.2 **Stream Delay:** Player POV streams must have at least a **120-second (2-minute) delay**, unless Crossfire administration approves a different delay in writing.
+* 6.1.3 **Stream Title:** Players must include **@PlayCrossfire** in the stream title.
+* 6.1.4 **VOD Settings:** Players streaming on Twitch must enable **Store past broadcasts** and **Always Publish VODs**. Streams on other platforms must make an equivalent full recording available to admins upon request.
+* 6.1.5 Players should link their stream in the designated Discord self-promotion channel.
+* 6.1.6 **Admin Discretion:** Crossfire administration may restrict, deny, or revoke POV streaming permission, impose additional conditions, require a longer delay, or approve exceptions. Exceptions require prior written admin approval through the official Discord ticket system.
+* 6.1.7 Streaming permission does not authorize players or coaches to watch or receive information from any broadcast of their ongoing match; see Section 7.4.
+* 6.1.8 Player POV streams do not require co-stream approval or a community caster role.
+
+### 6.2 Community Broadcasting
+
+* 6.2.1 Community broadcasting is governed by Crossfire's separate **Community Broadcasting Guidelines**.
+* 6.2.2 Anyone wishing to community broadcast must contact Crossfire administration through the official Discord ticket system to receive the guidelines and obtain **written approval before broadcasting**.
+* 6.2.3 Approved broadcasters must follow the guidelines and all conditions specified in their written approval.
+* 6.2.4 All permissions, restrictions, conditions, and exceptions are subject to admin discretion. Crossfire administration may approve, deny, limit, or revoke broadcast permission.
+* 6.2.5 Tournament participation, access to a matchroom, or possession of a CSTV connection does not automatically grant broadcast permission.
+* 6.2.6 Community broadcast approval does not authorize restreaming an official Crossfire or partner feed. Co-streaming requires separate approval under Section 6.5.
+
+### 6.3 CSTV Access
+
+* 6.3.1 To request CSTV access, contact Crossfire admins through the official Discord ticket system.
+* 6.3.2 Approved broadcasters may receive access to designated broadcast channels where connection details are provided.
+* 6.3.3 CSTV IPs, passwords, and other restricted connection details must not be shared with unauthorized parties without prior written admin approval.
+* 6.3.4 CSTV access may be limited or revoked at admin discretion. Access does not authorize restreaming an official Crossfire or partner feed.
+
+### 6.4 Broadcast Rights
+
+* 6.4.1 Official tournament matches may be broadcast by Crossfire staff or approved partners.
+* 6.4.2 **Official Broadcast Delay:** Official broadcasts must use a minimum **90-second delay**, unless Crossfire administration approves a different delay in writing.
+* 6.4.3 Crossfire retains all rights to its official broadcast production. Player streaming, community broadcast, and co-stream permissions are limited to the coverage expressly authorized.
+* 6.4.4 Rebroadcasting, simulcasting, or retransmitting an official Crossfire or approved partner broadcast, including its video, audio, or commentary, requires **prior written admin approval**.
+* 6.4.5 Broadcast violations may result in required stream changes, termination of coverage, or revocation of permission or CSTV access, at admin discretion. Participant violations may also result in penalties under Section 7.
+* 6.4.6 Broadcast permissions or delay exceptions do not waive the stream-sniping restrictions in Section 7.4.
+
+### 6.5 Co-Streaming
+
+* 6.5.1 Co-streaming is governed by Crossfire's separate **[Co-Streaming Guidelines](Co-Streaming%20Guidelines)**.
+* 6.5.2 Anyone wishing to co-stream must contact Crossfire administration through the official Discord ticket system to receive the guidelines and obtain **written approval before co-streaming**.
+* 6.5.3 Approved co-streamers must follow the guidelines and all conditions specified in their written approval.
+* 6.5.4 Co-stream approval does not grant permission to independently broadcast from CSTV. Community broadcasting requires separate approval under Section 6.2.
+* 6.5.5 All permissions, restrictions, conditions, and exceptions are subject to admin discretion. Crossfire administration may approve, deny, limit, or revoke co-stream permission.
+
+---
+
+## 7. Penalties
+
+* Cheating, account sharing, stream sniping, betting violations, and other integrity violations are subject to the penalties below, including potential disqualification and bans. Admins reserve final authority.
+
+### 7.1 Cheating and Third-Party Software
+
+* 7.1.1 **Cheating of any kind** results in immediate expulsion from Crossfire GG.
+* 7.1.2 **Account sharing** during matches results in match forfeiture and expulsion.
+* 7.1.3 If a player is banned mid-season, **all their team's results may be subject to forfeiture** at admin discretion, consistent with Section 3.2.5.
+* 7.1.4 Use of unauthorized third-party programs prohibited.
+* 7.1.5 **No custom player models** allowed.
+
+### 7.2 Exploits and Illegal Actions
+
+* 7.2.1 Exploiting known or unknown bugs for advantage is **prohibited**.
+* 7.2.2 **Pixel walking, invisible ledges, or glitching** banned.
+* 7.2.3 No bomb plants in **floating positions** or **through solid objects**.
+* 7.2.4 Bombs must be **audible** to opposing team.
+* 7.2.5 Players must not join enemy team during match.
+* 7.2.6 Boosting involving **clipping is illegal**.
+* 7.2.7 All infractions handled on **case-by-case basis**. Penalties can include forfeits or disqualification.
+
+### 7.3 Communication Violations
+
+* 7.3.1 Use of **racial slurs** results in **FFL (Forfeit Loss)**.
+* 7.3.2 Second offense leads to **tournament ban**.
+* 7.3.3 Public posting of disputes or admin conversations may result in penalties.
+* 7.3.4 All players must uphold spirit of fair play and competition at all times.
+
+### 7.4 Stream Sniping
+
+* 7.4.1 Players and coaches may not watch any broadcast of their ongoing match, including Twitch streams, unless expressly permitted by Crossfire administration.
+* 7.4.2 This restriction applies **between maps** and during **technical pauses**.
+* 7.4.3 Admins will assess suspected violations and determine penalties **at their discretion**.
+* 7.4.4 Violations **may result in a match forfeit and/or tournament ban**, at admin discretion.
+
+### 7.5 Betting Violations
+
+* 7.5.1 **Betting on own matches** strictly prohibited.
+* 7.5.2 Violations result in immediate disqualification and potential permanent ban.
+
+### 7.6 Repetitive Issues
+
+* 7.6.1 Teams with repetitive rule violations subject to escalating penalties.
+* 7.6.2 Admins reserve right to remove teams with habitual violations.
+
+---
+
+## 8. Tournament Administration
+
+### 8.1 Admin Authority
+
+* 8.1.1 Admin decisions are **final and confidential**.
+* 8.1.2 Crossfire GG reserves right to adjudicate on any issue not explicitly addressed by rules.
+* 8.1.3 Conflict resolution decisions by Crossfire GG are **confidential** unless otherwise permitted by written consent.
+* 8.1.4 Crossfire GG not responsible for enforcing private agreements between players or teams.
+* 8.1.5 Admins may speak to teams directly in FACEIT matchrooms or via in-game text chat depending on situation.
+
+### 8.2 Admin Communication
+
+* 8.2.1 All communication with Crossfire admins done via Discord 🚨┃make-a-ticket.
+* 8.2.2 "Call Admin" button on FACEIT match pages will NOT be used for official admin communication, except during or near match time.
+* 8.2.3 For team role access to match chat, go to Discord 🙋┃role-request.
+* 8.2.4 Admins contacted through Support Channel in Crossfire GG Discord.
+
+### 8.3 Protests and Appeals
+
+* 8.3.1 Protests must be filed through **official Crossfire Discord ticket system**.
+* 8.3.2 Protests must include supporting evidence (screenshots, match links, or demo timestamps).
+* 8.3.3 Teams have up to **1 day after match concludes** to submit formal protest. In the Swiss Stage, a protest that could change the next round's pairings must be filed before those pairings are published.
+* 8.3.4 Appeals escalate from **Match Admin → Head Admin → Tournament Director**.
+* 8.3.5 Final decisions logged and archived for record-keeping.
+* 8.3.6 All public standings, results, and prize data posted on **X (Twitter) & Discord**.
+
+---
+
+## 9. Prizes
+
+### 9.1 Prize Pool
+
+* 9.1.1 **The Europe Season 1 prize pool is _TBD_.** It is announced before Swiss Round 1.
+
+  | Placement | Payout |
+  |-----------|--------|
+  | 1st | _TBD_ |
+  | 2nd | _TBD_ |
+  | 3rd | _TBD_ |
+  | **Total** | _TBD_ |
+
+* 9.1.2 The prize pool does not decrease after it is announced. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
+* 9.1.3 Final prize distribution will be published with the final brackets.
+
+### 9.2 Prize Distribution
+
+* 9.2.1 Winners contacted within **14 days** of tournament conclusion.
+* 9.2.2 Prizes distributed via **PayPal only**.
+* 9.2.3 Payments made within **90 days** of all required paperwork submission.
+* 9.2.4 Crossfire GG not responsible for prize splits between players and organizations.
+* 9.2.5 Payments sent to **team captain or organization**.
+* 9.2.6 All prizes (Cash, FACEIT Points & Products) sorted and distributed once season completed.
+* 9.2.7 For prize issues, contact league manager via Discord 🚨┃make-a-ticket.
+
+---
+
+## 10. Frequently Asked Questions
+
+**Q: How big is Europe Season 1 and how does the format work?**  
+A: **24 teams.** The top 8 VRS-seeded teams bye directly to the Playoffs. The other 16 play a five-round **Swiss Stage**: 3 wins and you advance, 3 losses and you are out. 8 teams qualify and join the 8 bye teams in a **16-team double-elimination bracket**, with a BO5 Grand Final and no bracket reset; see Section 2.
+
+**Q: How does Swiss pairing work?**  
+A: Round 1 is seeded (9 v 17, 10 v 18, and so on through 16 v 24). After that you only play teams with the same record as you, ranked by Buchholz score and then pre-season seed, highest against lowest, and you never play the same team twice; see Section 2.2.7.
+
+**Q: When do we have to play our matches?**  
+A: Every round has a two-day window. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET**. Swiss matches cannot leave their window, because the next round is paired from the results; see Sections 2.2.5 and 4.1.
+
+**Q: How big is the prize pool?**  
+A: _TBD_. It will be announced before Swiss Round 1 and does not go down afterward; see Section 9.1.
+
+**Q: Do all players need a FACEIT account?**  
+A: Yes. FACEIT AC is mandatory for every player.
+
+**Q: Does every player have to live in Europe?**  
+A: No. **Three of your five starters** must reside in Europe, per the countries and territories listed in Section 1.2.3. The VAC/platform-ban and FACEIT Anti-Cheat requirements still apply to every player on the roster.
+
+**Q: How does VRS affect seeding?**  
+A: VRS-matched teams are seeded first, based on the fixed Valve Regional Standings (Europe) publication dated **January 4, 2027**; the top 8 receive a bye directly to Playoffs. This is a seeding outcome of open registration, not an invitation.
+
+**Q: How are teams without a VRS ranking seeded?**  
+A: By European league division in the order **ECL > Advanced > Main > Intermediate > Open > New Team**, followed by league win/loss record and documented competitive results; see Section 2.4.
+
+**Q: When do we do the map veto?**  
+A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
+
+**Q: How do we sign up?**  
+A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+
+**Q: When does registration open and close?**  
+A: It opens **December 23, 2026 at 8:00 PM CET** and closes **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Seeding and Swiss Round 1 pairings are published before Round 1 opens on January 9.
+
+**Q: How late can we ask for a reschedule?**  
+A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
+
+**Q: Can the UB Final be played early?**  
+A: Yes. The UB Final may be moved forward to **Thursday, January 28** if both teams agree and admins approve. Otherwise it is played on Friday, January 29; see Section 2.3.8.
+
+**Q: How are Playoff seeds decided?**  
+A: The 8 bye teams take seeds 1–8 in pre-season seed order. The 8 Swiss qualifiers take seeds 9–16, ranked by Swiss record (3–0, then 3–1, then 3–2), then Buchholz score, then round difference, then pre-season seed. The bracket is standard: 1 v 16, 2 v 15, and so on; see Section 2.5.
+
+**Q: When are the Playoff bracket and seeds published?**  
+A: Once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19.
+
+**Q: Can we change our substitutes during Playoffs?**  
+A: Yes. Teams may make a maximum of **2 substitute roster changes total** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player counts as one change. Every lineup must still satisfy the applicable three-of-five requirement.
+
+**Q: Does using an already registered substitute count toward the 2-change limit?**  
+A: No. The limit applies to changes to the substitute roster slots, not the number of matches played by an already registered substitute. Every lineup must still satisfy the applicable three-of-five requirement. Substitutions during a match or between maps require a verifiable emergency and admin approval.
+
+**Q: What counts as my team's "Core"?**  
+A: For Non-VRS teams, the reference roster is their five original registered starters. For VRS-matched teams, it is the five players listed on their matched VRS Europe roster in the **January 4, 2027 publication**. Teams must field at least three players from the applicable five for the entirety of every match, including Playoffs. The qualifying three may differ between matches.
+
+**Q: How does the Grand Final work?**  
+A: BO5 with **no bracket reset**. The veto is **Ban → Ban → Pick → Pick → Pick → Pick.** The remaining unpicked map is awarded to the Upper Bracket winner as its automatic map advantage and is not played. The Upper Bracket winner starts the series 1–0, and the four picked maps are played in selection order until a team reaches 3 total map wins.
+
+**Q: Can I stream my POV?**  
+A: Yes, subject to admin discretion, with at least a 2-minute delay, @PlayCrossfire in the title, and VODs enabled. Any exception requires prior written admin approval; see Section 6.1.
+
+**Q: Can I community cast a match?**  
+A: Contact Crossfire administration through the official Discord ticket system to receive the Community Broadcasting Guidelines and obtain written approval before broadcasting. Permissions and exceptions are subject to admin discretion; see Section 6.2.
+
+**Q: Can I co-stream the official Crossfire broadcast?**  
+A: Contact Crossfire administration through the official Discord ticket system to receive the Co-Streaming Guidelines and obtain written approval before co-streaming. Permissions and exceptions are subject to admin discretion; see Section 6.5.
+
+**Q: Can players or coaches watch their match's broadcast?**  
+A: Players and coaches may not watch a broadcast of their ongoing match, including between maps or during technical pauses, unless expressly permitted by Crossfire administration. Violations may result in a match forfeit and/or tournament ban at admin discretion.
+
+**Q: How do I contact admins or submit a protest?**  
+A: Use the official Crossfire Discord ticket system. Formal protests must include supporting evidence and be submitted within 1 day of match conclusion.
+
+---
+
+© Crossfire Network LLC 2027 All Rights Reserved
+
+**Last Updated: 12/09/2026**

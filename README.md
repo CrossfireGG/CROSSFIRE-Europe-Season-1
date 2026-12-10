@@ -1,0 +1,357 @@
+# Crossfire GG Europe
+
+**Online Tier-2 CS2 Tournament** | January 9 – January 31, 2027
+**VRS-Aligned Event.** Structured in alignment with Valve Regional Standings (VRS) integrity guidelines
+
+---
+
+## Quick Links
+
+- **Europe Season 1 Registration:** Join the [Discord](https://discord.gg/PczPADKPvf), then go to `📖┃eu-season-1-info`
+- **Entry Fee Payment:** Posted in `📖┃eu-season-1-info` on Discord
+- **Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
+- **Twitter (X):** [@PlayCrossFireGG](https://x.com/PlayCrossFireGG)
+- **Twitch:** [PlayCrossFire](https://www.twitch.tv/PlayCrossFire)
+- **Twitch (Secondary):** [playcrossfirecs2](https://www.twitch.tv/playcrossfirecs2)
+- **YouTube:** [@CrossfireGG](https://www.youtube.com/@CrossfireGG)
+- **FACEIT Hub:** [CrossfireGG](https://www.faceit.com/en/organizers/1b5c9ed3-5233-4c58-8761-78f6ef5a0fd9/CrossfireGG)
+
+---
+
+## Tournament Classification
+
+CrossfireGG Europe operates as an open-registration Tier-2 structured competition. **Europe Season 1 is run in alignment with Valve Regional Standings (VRS) integrity guidance.** Valve Regional Standings (VRS) are referenced for seeding integrity and competitive structure. This event does **NOT** utilize Direct VRS Invites. Every team enters through fully open registration, and the top 8 seeded teams (determined by VRS Europe rank) receive a bye directly to the Playoffs as a seeding outcome, not an invitation. This is **not a casual or community cup**; it is a professionally-operated tournament adhering to competitive Counter-Strike 2 standards.
+
+### Key Information
+
+- **Europe Season 1 Dates:** January 9 – January 31, 2027
+- **Game:** Counter-Strike 2 (CS2)
+- **Tournament Type:** Online Tier-2, VRS-Aligned, structured in alignment with Valve Regional Standings (VRS) integrity guidelines
+- **Region:** Europe
+- **Location:** Online (FACEIT)
+- **Teams:** **24 teams** — 8 top-seeded teams receive a Playoff bye, and the remaining 16 play the Swiss Stage. All determined through open registration
+- **Entry Fee:** _TBD_ per team
+- **Payment:** Due immediately after registration submission
+- **Prize Pool:** _TBD_. See [Prize Pool](#prize-pool)
+- **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
+- **Registration Opens:** December 23, 2026, 8:00 PM CET
+- **Registration Closes:** January 5, 2027, 8:00 PM CET — or earlier if all 24 slots are filled first
+
+---
+
+## Field Size: 24 Teams
+
+| Field | Playoff Byes | Swiss Stage Teams | Swiss Format | Swiss Qualifiers | Playoffs |
+|-------|--------------|-------------------|--------------|------------------|----------|
+| **24 teams** | 8 | 16 | 5 rounds, 3 wins advance / 3 losses out | 8 | 16-team double elimination |
+
+- Registration stays open until all **24** slots are filled, and no later than **January 5, 2027, 8:00 PM CET**.
+- Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list**. Reserve teams are brought in, in order, to replace withdrawals before Swiss Round 1 pairings are published.
+- If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Swiss Round 1.
+
+---
+
+## Prize Pool
+
+**The Europe Season 1 prize pool is _TBD_** and will be announced before Swiss Round 1.
+
+| Placement | Payout |
+|-----------|--------|
+| 1st | _TBD_ |
+| 2nd | _TBD_ |
+| 3rd | _TBD_ |
+| **Total** | _TBD_ |
+
+- The prize pool **does not decrease** after it is announced. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
+
+Full prize terms, including payout method and timelines, are in [Rules.md, Section 9](Rules.md#9-prizes).
+
+---
+
+## Roster & Core Policy
+
+CrossfireGG does not enforce a full roster lock during the Swiss Stage. Teams may adjust players prior to Playoffs, subject to tournament administration approval. Roster changes do not change the five-player reference roster used for the requirements below.
+
+### VRS-Matched Teams
+
+- Must field at least three (3) of the five players listed on their matched VRS Europe roster in the **January 4, 2027 publication** for the entirety of every match, including Playoffs.
+- Any three of those five players may satisfy this requirement. The same three players are not required across matches.
+- Must maintain at least three of those snapshot players on their official tournament roster throughout the tournament. Falling below three results in disqualification.
+- These requirements remain in effect regardless of any approved roster changes or substitutions.
+
+### Non-VRS Teams
+
+- Must field at least three (3) of their five original registered starters for the entirety of every match, including Playoffs.
+- Any three of those original five starters may satisfy this requirement. The same three players are not required across matches.
+- Later roster additions do not become original registered starters or change this five-player reference roster.
+
+### Duplicate Core Restrictions
+
+- No two teams may share three or more players from their applicable five-player reference rosters.
+- Teams found in violation will be disqualified.
+
+### Roster Changes & Substitutions
+
+- **Swiss Stage:** Starters and substitutes may be adjusted, subject to administration approval.
+- **Playoffs:** Teams may make up to **2 substitute roster changes total**, limited to the **Sub 1 / Sub 2 slots**, subject to administration approval.
+- Each replacement of one player in either substitute slot counts as one change. Replacing both substitute players counts as two changes.
+- Using an already registered substitute does not count as a substitute roster change.
+- The applicable five-player reference roster remains fixed throughout the tournament. Every lineup must satisfy the applicable three-of-five requirement.
+- No roster change may cause a team to fall below the residency requirement.
+
+### Coach Substitution Rule
+
+- Registered team coaches may substitute as players, provided they are listed on the official roster before match start, meet all eligibility requirements, and the lineup continues to satisfy the applicable three-of-five requirement.
+
+---
+
+## Seeding Integrity Policy
+
+- VRS matching uses the fixed **January 4, 2027** VRS publication (Europe). At least three registered starters must appear on the matched VRS roster.
+- VRS-matched teams must field at least three players from that matched five-player VRS roster throughout every match.
+- Non-VRS teams must field at least three of their five original registered starters throughout every match.
+- The qualifying three players may differ between matches.
+- Seeding does not imply a full roster lock prior to Playoffs.
+- Teams disqualified due to roster continuity violations will not retain seeded positions.
+
+---
+
+## Tournament Format
+
+**63 matches in total:** 33 in the Swiss Stage and 30 in the Playoffs.
+
+### Swiss Stage
+
+- **Format:** 16-team Swiss, five rounds
+- **Field:** Seeds 9–24. The 8 highest-seeded VRS teams (seeds 1–8) bye directly to Playoffs and do not play the Swiss Stage
+- **Match Type:** All matches are Best-of-3 (BO3)
+- **Advancement:** A team that reaches **3 wins advances**; a team that reaches **3 losses is eliminated**. **8 teams qualify** for the Playoffs
+- **Duration:** Saturday, January 9 – Monday, January 18, 2027
+
+**Round Windows:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at 8:00 PM CET.
+
+| Round | Window | Default Day | Matches |
+|-------|--------|-------------|---------|
+| Swiss Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
+| Swiss Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
+| Swiss Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
+| Swiss Round 4 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 | 6 |
+| Swiss Round 5 | Sunday, January 17 – Monday, January 18 | Monday, January 18 | 3 |
+
+Each Swiss round is paired from the results of the round before it, so **a Swiss match cannot be moved outside its own round window.**
+
+### Swiss Pairing
+
+- **Round 1:** seeded pairing — **9 v 17, 10 v 18, 11 v 19, 12 v 20, 13 v 21, 14 v 22, 15 v 23, 16 v 24**
+- **Rounds 2–5:** teams are only paired against teams with the **same win–loss record**. Inside each record group, teams are ranked by **Buchholz score** (the sum of their opponents' current win–loss differences), then by pre-season seed, and the highest-ranked team plays the lowest-ranked team
+- **No rematches.** Two teams never meet twice in the Swiss Stage. If the standard pairing would cause a rematch, the next-lowest team that avoids it is used instead
+- Pairings for each round are published once the previous round is complete
+
+| After | Record groups still playing |
+|-------|-----------------------------|
+| Round 1 | 1–0, 0–1 |
+| Round 2 | 2–0, 1–1, 0–2 |
+| Round 3 | 3–0 **advance**, 2–1, 1–2, 0–3 **eliminated** |
+| Round 4 | 3–1 **advance**, 2–2, 1–3 **eliminated** |
+| Round 5 | 3–2 **advance**, 2–3 **eliminated** |
+
+### Seeding Method
+
+Teams are seeded using a **VRS-first, record-second methodology**:
+
+1. **VRS-matched teams:** a team is matched to a Valve Regional Standings (Europe) roster when 3 or more of its signed-up **Starters** (substitutes are not counted) also appear on that VRS entry's roster. VRS-matched teams are seeded ahead of all others, ordered by VRS standing (best to worst).
+2. **Top 8 seeds bye directly to Playoffs.** The 8 best VRS-matched teams do not play the Swiss Stage.
+3. **Remaining teams are seeded by European ESEA League Division**, best to worst: ECL > Advanced > Main > Intermediate > Open, then by regular-season record/placement within each tier.
+4. **Fresh Teams** (teams with no VRS match and no qualifying ESEA record) are seeded last, below every ranked team.
+5. Seeds 9–24 enter the Swiss Stage and are paired in Round 1 as shown above.
+
+Full team-by-team seeding is published in [Teams and Rankings](Teams.md).
+
+### Playoff Stage
+
+- **Format:** 16-Team Double Elimination Bracket
+- **Field:** 8 teams qualify through the Swiss Stage + 8 top-seeded teams bye directly in
+- **Match Type:** All matches are Best-of-3 (BO3)
+- **Grand Final:** Best-of-5 (BO5), **no bracket reset**. The Upper Bracket Champion begins the Grand Final with a 1-0 map advantage
+- **Duration:** January 19 – January 31, 2027
+- Each match is played on its **default day** unless both teams agree on another time inside the round window, with admin approval
+
+**Playoff Rounds:**
+
+| Round | Window | Default Day |
+|-------|--------|-------------|
+| UB Round of 16 | Tuesday, January 19 – Wednesday, January 20 | Wednesday, January 20 |
+| UB Quarterfinals + LB Round 1 | Thursday, January 21 – Friday, January 22 | Friday, January 22 |
+| UB Semifinals + LB Round 2 | Saturday, January 23 – Sunday, January 24 | Sunday, January 24 |
+| LB Round 3 | Monday, January 25 – Tuesday, January 26 | Tuesday, January 26 |
+| LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
+| UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
+| LB Final | **Saturday, January 30** | Saturday, January 30 |
+| Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
+
+**UB Final Early Option:** the UB Final may be moved forward to **Thursday, January 28**, the Thursday before Finals weekend, if both teams agree and admins approve.
+
+### Playoff Seeding
+
+16 teams make the Playoffs. Seeds decide the UB Round of 16 pairings.
+
+| Seeds | Teams | Ordered by |
+|-------|-------|------------|
+| 1 – 8 | The 8 Playoff bye teams | Pre-season seed order |
+| 9 – 16 | The 8 Swiss qualifiers | Swiss ranking below |
+
+**Swiss qualifiers are ranked by:**
+
+1. Swiss record — **3–0** above **3–1** above **3–2**
+2. Buchholz score
+3. Round difference
+4. Pre-season seed
+
+**The bracket.** Standard pairing, top seed against bottom seed: **1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9**. Every UB Round of 16 match is a bye team against a Swiss qualifier.
+
+**Publication.** Playoff seeds and the bracket are published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19.
+
+Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
+
+---
+
+## Registration & Eligibility Policy
+
+### How to Sign Up
+
+**Registration runs through Discord.** There is no separate signup site — to enter Europe Season 1 a team must be in the Crossfire GG Discord.
+
+1. **Join the Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
+2. **Go to `📖┃eu-season-1-info`.** The registration form, the entry-fee payment method, and every signup announcement are posted in that channel
+3. **Submit the registration form** with your full roster, then pay the entry fee immediately. A slot is only held once registration **and** payment are complete
+4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
+
+Signups open **December 23, 2026 at 8:00 PM CET** and close **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
+
+### Open Registration
+
+- **All teams enter via open registration.** Any eligible European team may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 5, 2027, 8:00 PM CET**
+- **No Direct VRS Invites.** VRS standings are used only as a transparent reference for competitive seeding within an open registration format; the top 8 seeds bye to Playoffs as a result of that seeding, not as an invitation
+- All current VRS Europe-ranked teams are confirmed eligible to register
+
+### VRS Seeding Priority
+
+Teams are seeded based on their standing in the VRS Leaderboard (Europe), using the fixed publication dated **January 4, 2027**:
+
+1. **VRS-matched teams** receive seeding priority based on their VRS rank (seeding priority does NOT mean invitation status). A team is VRS-matched when 3 or more of its signed-up **Starters** (substitutes are not counted) share a core with an official VRS-ranked roster.
+2. **Non-VRS teams** are seeded by European ESEA League Division and season record.
+3. **Fresh Teams** (no VRS match, no qualifying ESEA record) are seeded last.
+4. **Final Seeding:** Publicly announced before Swiss Round 1 begins.
+
+### Region Eligibility
+
+- **Region:** Europe
+- **A majority of each team's starting lineup (3 of 5 players) must reside in Europe.** See the eligible countries and territories list below
+- All players must be able to connect to European servers with stable connection
+- No player may have an active VAC or platform ban
+- All players must have FACEIT Anti-Cheat installed
+
+**Eligible European countries and territories:** Albania, Andorra, Armenia, Austria, Azerbaijan, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czech Republic, Denmark, Estonia, Faroe Islands, Finland, France, Georgia, Germany, Gibraltar, Greece, Hungary, Iceland, Ireland, Israel, Italy, Kazakhstan, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom, Vatican City.
+
+---
+
+## Tournament Timeline
+
+| Date | Milestone |
+|------|-----------|
+| **December 23, 2026, 8:00 PM CET** | Signups Open in Discord `📖┃eu-season-1-info` |
+| Rolling | Signups Close early once all 24 slots are filled |
+| **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Europe Season 1 seeding) |
+| **January 5, 2027, 8:00 PM CET** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
+| **Before January 9, 2027** | Seeding, VRS Lookup, Playoff Byes and Swiss Round 1 Pairings Published |
+| **January 9, 2027** | Swiss Stage Begins (Round 1 window opens) |
+| **January 18, 2027** | Swiss Stage Ends (Round 5); Playoff seeds and bracket published |
+| **January 19, 2027** | Playoffs Begin (UB Round of 16) |
+| **January 29, 2027** | UB Final + LB Round 5 |
+| **January 30, 2027** | LB Final |
+| **January 31, 2027** | Grand Final & Tournament Conclusion |
+
+---
+
+## Match Integrity & Administration
+
+### Competitive Platform
+
+- **Platform:** All matches hosted on FACEIT
+- **Server Region:** Europe
+- **Server Settings:** Official competitive CS2 settings (MR12/3)
+
+### Anti-Cheat Enforcement
+
+- **Required:** FACEIT Anti-Cheat (AC) is mandatory for all matches
+- Matches will not start if any player does not have AC enabled
+- Players must run FACEIT AC during all matches. Failure results in **match forfeit**
+- Players with **active VAC bans or platform bans are ineligible**
+
+### Map Veto Timing
+
+- **Map vetoes must start 30 minutes before the scheduled match time.** If a team is not present, maps will be banned and picked at random on that team's behalf
+
+### Reschedule Cutoff
+
+- **Teams may not request a reschedule within five (5) hours of the scheduled match start time**
+
+### Camera Requirement (VRS Integrity Rule)
+
+- Players must have a working camera setup available upon request
+- Admins may request players to turn on cameras at any time during matches for integrity verification, especially in VRS-eligible matches
+
+### Forfeit Rule
+
+- Any match not played within the scheduled round window without approved rescheduling will be recorded as a **forfeit loss**
+
+### Demo Recording
+
+- All official matches are recorded and archived
+- Demos available for admin review and dispute resolution
+- Demo access provided through FACEIT platform
+
+### Tournament Administration
+
+- **Primary Rulebook:** Will be published in `📖┃eu-season-1-info` on Discord before the season begins, and posted to GitHub under **Rules.md**: [Rules](https://github.com/CrossfireGG/CROSSFIRE-Europe-Season-1/blob/main/Rules.md)
+- Tournament administration retains final authority on disputes
+- Admin decisions are **final and confidential**
+- CrossfireGG reserves the right to adjudicate on any issue not explicitly addressed by the rules
+- All protests must be filed through official Discord ticket system within 1 day of match conclusion
+
+### Broadcast & Streaming
+
+- Official Broadcast & Streaming Rules Apply
+- See `CROSSFIRE📺┃streaming` in Discord for full broadcast policy
+- Co-streaming is governed by the [Co-Streaming Guidelines](Co-Streaming%20Guidelines)
+
+---
+
+## Europe Season 1 vs NA Season 8: Key Differences
+
+Platform, match settings, anti-cheat, roster and VRS integrity rules are **the same as NA Season 8**. The differences are region, field size, format and schedule.
+
+### Region
+
+- **Europe Season 1** is played on **European servers**, seeded from the **VRS Europe** leaderboard and European ESEA divisions, and requires a **majority of the starting lineup (3 of 5) to reside in Europe**. All times are **Central European Time (CET)**.
+
+### Field Size & Format
+
+- **NA Season 8:** 56 or 68 teams, round-robin groups, 32-team double elimination.
+- **Europe Season 1:** a fixed **24-team** field. Seeds 1–8 bye to Playoffs; seeds 9–24 play a **16-team, five-round Swiss Stage** (3 wins advance, 3 losses out), and **8 qualify** for a **16-team double-elimination bracket**.
+
+### Schedule
+
+- **Europe Season 1** runs over **three weeks**, January 9 – 31, 2027. Every round has a **two-day window**, and the **default day is day 2** of the window. Finals weekend (UB Final + LB Round 5, LB Final, Grand Final) is played on fixed single days, January 29 – 31, and the UB Final may be moved forward to Thursday, January 28.
+
+---
+
+## Documentation
+
+- [Tournament Rules and Regulations](Rules.md): the full Europe Season 1 rulebook
+- [Teams and Rankings](Teams.md): seeding, Playoff byes, and Swiss Stage pairings
+- [Co-Streaming Guidelines](Co-Streaming%20Guidelines): approval and conduct rules for co-streamers
+
+---
+
+© Crossfire Network LLC 2027 All Rights Reserved
