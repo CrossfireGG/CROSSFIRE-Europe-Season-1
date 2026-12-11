@@ -2,7 +2,7 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Europe Season 1 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 14, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 15 – 24, 2027. Playoff seeds and the bracket are published as soon as the Group Stage ends on January 14, 2027.
+> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 14, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 15 – 31, 2027. Playoff seeds and the bracket are published as soon as the Group Stage ends on January 14, 2027.
 >
 > Seeding uses the fixed Valve Regional Standings (Europe) publication dated January 4, 2027.
 
