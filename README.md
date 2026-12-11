@@ -36,7 +36,7 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 - **Prize Pool:** **$5,000 USD**. See [Prize Pool](#prize-pool)
 - **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
 - **Registration Opens:** December 25, 2026, 8:00 PM CET
-- **Registration Closes:** January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET) — or earlier if all 24 slots are filled first
+- **Registration Closes:** January 6, 2027, 8:00 PM CET — or earlier if all 24 slots are filled first
 
 ---
 
@@ -46,7 +46,7 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 |-------|--------------|-------------------|--------------|------------------|----------|
 | **24 teams** | 8 | 16 | 4 groups × 4 teams, 3 rounds, top 2 advance | 8 | 16-team double elimination |
 
-- Registration stays open until all **24** slots are filled, and no later than **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**.
+- Registration stays open until all **24** slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
 - Slots are filled in the order teams complete registration **and** payment. Once all 24 slots are filled, further teams may join a **reserve list** without paying. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published, and pay the entry fee only when they are brought in.
 - **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal.
 - If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Group Stage Round 1.
@@ -239,11 +239,11 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 3. **Submit the registration form** with your full roster, then pay the **$250** entry fee immediately. A slot is only held once registration **and** payment are complete
 4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
 
-Signups open **December 25, 2026 at 8:00 PM CET** and close **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
+Signups open **December 25, 2026 at 8:00 PM CET** and close **January 6, 2027, 8:00 PM CET**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
 
 ### Open Registration
 
-- **All teams enter via open registration.** Any eligible European team may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**
+- **All teams enter via open registration.** Any eligible European team may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**
 - **No Direct VRS Invites.** VRS standings are used only as a transparent reference for competitive seeding within an open registration format; the top 8 seeds bye to Playoffs as a result of that seeding, not as an invitation
 - All current VRS Europe-ranked teams are confirmed eligible to register
 
@@ -275,7 +275,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Europe), using 
 | **December 25, 2026, 8:00 PM CET** | Signups Open in Discord `📖┃eu-season-1-info` |
 | Rolling | Signups Close early once all 24 slots are filled |
 | **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Europe Season 1 seeding) |
-| **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
+| **January 6, 2027, 8:00 PM CET** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
 | **Before January 9, 2027** | Seeding, VRS Lookup, Playoff Byes and Group Draws Published |
 | **January 9, 2027** | Group Stage Begins (Round 1 window opens) |
 | **January 14, 2027** | Group Stage Ends (Round 3) |

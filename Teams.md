@@ -246,7 +246,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 The VRS (Valve Regional Standings) leaderboard is the official ranking system used for competitive Counter-Strike 2.
 
-**Snapshot Date:** January 4, 2027 (Europe), taken before registration closes on January 7. This single fixed publication is used for all Europe Season 1 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
+**Snapshot Date:** January 4, 2027 (Europe), taken before registration closes on January 6. This single fixed publication is used for all Europe Season 1 seeding and for the VRS reference rosters described in [Rules.md, Section 1.2.1.1](Rules.md#12-roster-submission-guidelines).
 
 ### Prize Pool
 
