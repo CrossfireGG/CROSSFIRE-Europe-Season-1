@@ -17,7 +17,7 @@
    - [1.4 Substitutions](#14-substitutions)
 2. [Tournament Format and Structure](#2-tournament-format-and-structure)
    - [2.1 Tournament Overview](#21-tournament-overview)
-   - [2.2 Swiss Stage](#22-swiss-stage)
+   - [2.2 Group Stage](#22-group-stage)
    - [2.3 Playoff Stage](#23-playoff-stage)
    - [2.4 Seeding and VRS](#24-seeding-and-vrs)
    - [2.5 Playoff Seeding](#25-playoff-seeding)
@@ -72,9 +72,9 @@
 * 1.1.3 Entry fee is **$250 per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
-* 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Swiss Stage teams.
-  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list** and its entry fee is refunded, as an exception to Section 1.1.3. Reserve teams are brought in, in order, to replace withdrawals before Swiss Round 1 pairings are published.
-  * 1.1.6.2 If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Swiss Round 1.
+* 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Group Stage teams in 4 groups of 4.
+  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list** and its entry fee is refunded, as an exception to Section 1.1.3. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
+  * 1.1.6.2 If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Group Stage Round 1.
 
 ### 1.2 Roster Submission Guidelines
 
@@ -96,7 +96,7 @@
 * 1.3.3 **Team coaches are permitted to substitute** as players, provided they are listed on the official roster prior to match start and meet all eligibility requirements.
 * 1.3.4 **No multi-accounting** is allowed. Violations result in immediate disqualification.
 * 1.3.5 **Roster changes:**
-  * **Swiss Stage:** Allowed at any time, subject to admin approval. Roster changes do not alter the applicable five-player reference roster defined in Section 1.2.1.1.
+  * **Group Stage:** Allowed at any time, subject to admin approval. Roster changes do not alter the applicable five-player reference roster defined in Section 1.2.1.1.
   * **Playoff Stage:** Teams may make a maximum of **2 substitute roster changes total per team** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player in either substitute slot counts as one change. Replacing both substitute players counts as two changes.
   * Using a substitute who is already registered on the official roster **does not count as a substitute roster change**.
   * The applicable five-player reference roster remains fixed throughout the tournament. Any three of those five players may satisfy the match requirement; the same three are not required across matches.
@@ -116,41 +116,42 @@
 ### 2.1 Tournament Overview
 
 * 2.1.1 **Tournament Type:** Tier 2, VRS-aligned, structured to maintain VRS competitive integrity.
-* 2.1.2 **Total Teams:** **24** — 16 Swiss Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
-* 2.1.3 **Total Matches:** **63** — 33 in the Swiss Stage and 30 in the Playoffs.
+* 2.1.2 **Total Teams:** **24** — 16 Group Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
+* 2.1.3 **Total Matches:** **54** — 24 in the Group Stage and 30 in the Playoffs.
 * 2.1.4 **Prize Pool:** **$5,000 USD**; see Section 9.1.
 * 2.1.5 **Platform:** All matches hosted on FACEIT.
 * 2.1.6 **Server Region:** Europe.
 
-### 2.2 Swiss Stage
+### 2.2 Group Stage
 
-* 2.2.1 **Format:** 16-team Swiss, five rounds. Seeds 9–24 play the Swiss Stage; seeds 1–8 bye to the Playoffs.
-* 2.2.2 **Match Type:** All Swiss matches are Best-of-3 (BO3).
-* 2.2.3 **Advancement and Elimination:** A team that reaches **3 match wins advances** to the Playoffs. A team that reaches **3 match losses is eliminated**. **8 teams qualify.**
-* 2.2.4 **Duration:** Saturday, January 9 – Monday, January 18, 2027.
-* 2.2.5 **Round Windows:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
+* 2.2.1 **Format:** **4 Groups × 4 Teams** (16 teams in group stage). Seeds 9–24 play the Group Stage; seeds 1–8 bye to the Playoffs and are not placed in a group.
+* 2.2.2 **Match Type:** Round-Robin, Best-of-3 (BO3). Each team plays **three** matches (three rounds, no byes).
+* 2.2.3 **Duration:** Saturday, January 9 – Sunday, January 17, 2027.
+* 2.2.4 **Open Scheduling:** Every round has a three-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
 
   | Round | Window | Default Day | Matches |
   |-------|--------|-------------|---------|
-  | Swiss Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
-  | Swiss Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
-  | Swiss Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
-  | Swiss Round 4 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 | 6 |
-  | Swiss Round 5 | Sunday, January 17 – Monday, January 18 | Monday, January 18 | 3 |
+  | Round 1 | Saturday, January 9 – Monday, January 11 | Sunday, January 10 | 8 |
+  | Round 2 | Tuesday, January 12 – Thursday, January 14 | Wednesday, January 13 | 8 |
+  | Round 3 | Friday, January 15 – Sunday, January 17 | Saturday, January 16 | 8 |
 
-* 2.2.6 **Completion Deadline:** Every Swiss match must be finished inside its own round window. Because each round is paired from the results of the round before it, a Swiss match **cannot be moved outside its round window**.
-* 2.2.7 **Swiss Pairing:**
-  * 2.2.7.1 **Round 1:** seeded pairing by pre-season seed (Section 2.4.5) — **9 v 17, 10 v 18, 11 v 19, 12 v 20, 13 v 21, 14 v 22, 15 v 23, 16 v 24**.
-  * 2.2.7.2 **Rounds 2–5:** teams are paired only against teams with the **same win–loss record**. Inside each record group, teams are ranked by **Buchholz score**, then by pre-season seed, and the highest-ranked team plays the lowest-ranked team, the second-highest plays the second-lowest, and so on.
-  * 2.2.7.3 **Buchholz score** is the sum of the current match-win minus match-loss differences of every opponent a team has played in the Swiss Stage.
-  * 2.2.7.4 **No rematches.** Two teams never meet twice in the Swiss Stage. If the pairing in 2.2.7.2 would cause a rematch, the next-lowest-ranked team in the same record group that avoids it is used instead.
-  * 2.2.7.5 Pairings for each round are published once every match of the previous round is complete.
-* 2.2.8 **Playoff Seeds and Bracket:** Published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19, 2027; see Section 2.5.
+* 2.2.5 **Round-Robin Rotation:** Groups contain four teams, so every team plays in all three rounds. The rotation below is applied to each group's four seed positions:
+
+  | Round | Matches |
+  |-------|---------|
+  | Round 1 | 1 v 4, 2 v 3 |
+  | Round 2 | 3 v 4, 1 v 2 |
+  | Round 3 | 2 v 4, 1 v 3 |
+
+* 2.2.6 **Completion Deadline:** Every group match must be finished by the end of **Sunday, January 17, 2027**. A match that cannot be played inside its own round window may be moved to any later date inside the Group Stage window with admin approval, up to that deadline.
+* 2.2.7 **Seeding Day:** **Monday, January 18** is a no-game day, used to finalize group standings and Playoff seeding. No group or Playoff matches are played on this date. Final standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending; see Section 2.5.
+* 2.2.8 **Advancement:** Top 2 teams from each group advance to Playoffs (8 teams).
+* 2.2.9 **Tiebreakers:** Head-to-Head result between tied teams is the **primary tiebreaker**, followed by round differential / other standard metrics. This decides standings **inside a group**, including which team finishes first and which finishes second. Seed order **across groups** is set separately by Section 2.5.
 
 ### 2.3 Playoff Stage
 
 * 2.3.1 **Format:** 16-Team Double Elimination Bracket.
-* 2.3.2 **Composition:** 8 teams qualified from the Swiss Stage + 8 top-seeded teams that received a Playoff bye.
+* 2.3.2 **Composition:** 8 teams qualified from the Group Stage (top 2 per group) + 8 top-seeded teams that received a Playoff bye.
 * 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
 * 2.3.4 **Duration:** January 19 – January 31, 2027.
 * 2.3.5 **Grand Final:** There is **no bracket reset**. The Upper Bracket champion begins the Grand Final with a 1-0 map advantage; see Section 3.4.
@@ -184,28 +185,33 @@
 * 2.4.1 Seeding will incorporate Valve Regional Standings (VRS) as a priority for VRS-eligible teams, using the fixed VRS Europe publication dated **January 4, 2027**.
   * 2.4.1.1 A team is VRS-matched when at least three of its five registered starters appear on the same five-player roster in the **January 4, 2027 VRS publication**. Substitutes are not counted for initial VRS matching. That matched five-player VRS roster becomes the team's fixed reference roster for the match requirements in Section 1.2.1.1.
 * 2.4.2 **Seeding Priority:**
-  1. Teams with VRS ranking seeded first by VRS rank. The top 8 VRS-seeded teams receive a bye directly to the Playoffs and do not play the Swiss Stage.
+  1. Teams with VRS ranking seeded first by VRS rank. The top 8 VRS-seeded teams receive a bye directly to the Playoffs and do not play the Group Stage.
   2. Remaining teams seeded by their European ESEA League division in the following order: **ECL > Advanced > Main > Intermediate > Open > New Team**.
   3. Within the same division, teams will be ordered by their league win/loss record. Where teams have played different numbers of matches, win percentage will be used.
   4. Ties or teams without a comparable league record will be evaluated using documented competitive results. The basis for any such seeding decision will be published with the final seeding list.
-* 2.4.3 Seeds 9–24 enter the Swiss Stage and are paired in Round 1 as set out in Section 2.2.7.1.
-* 2.4.4 Final seeding list will be publicly posted before Swiss Round 1 begins.
-* 2.4.5 **Pre-season seed** means a team's position on the Section 2.4 seeding list as published before Swiss Round 1. It is used for Swiss pairing and as the final tiebreaker for Playoff seeding in Section 2.5.
+* 2.4.3 Seeds 9–24 are distributed across the 4 groups using a snake-seeding pattern (Group A→D, then D→A, and so on), so each group draws one team from each seeding band: **Group A** — seeds 9, 16, 17, 24; **Group B** — 10, 15, 18, 23; **Group C** — 11, 14, 19, 22; **Group D** — 12, 13, 20, 21. Within each group, the best-seeded team takes position 1 and the worst-seeded takes position 4.
+* 2.4.4 Final seeding list will be publicly posted before Group Stage Round 1 begins.
+* 2.4.5 **Pre-season seed** means a team's position on the Section 2.4 seeding list as published before Group Stage Round 1. It is used for the group draw and as the final tiebreaker for Playoff seeding in Section 2.5.
 
 ### 2.5 Playoff Seeding
 
-* 2.5.1 **Playoff Field:** 16 teams — the 8 Playoff bye teams and the 8 Swiss qualifiers. Playoff seeds determine the UB Round of 16 pairings.
+* 2.5.1 **Playoff Field:** 16 teams — the 8 Playoff bye teams, the 4 group winners, and the 4 group runners-up. Playoff seeds determine the UB Round of 16 pairings.
 * 2.5.2 **Seed Bands:**
   1. **Seeds 1–8:** the 8 Playoff bye teams, ordered by pre-season seed (Section 2.4.5).
-  2. **Seeds 9–16:** the 8 Swiss qualifiers.
-* 2.5.3 **Ordering of Swiss qualifiers:**
-  1. Swiss record — **3–0** above **3–1** above **3–2**.
-  2. Buchholz score (Section 2.2.7.3).
-  3. Round difference across all Swiss matches.
-  4. Pre-season seed (Section 2.4.5).
-* 2.5.4 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9. Every UB Round of 16 match is a Playoff bye team against a Swiss qualifier.
-* 2.5.5 **Publication:** Playoff seeds and the bracket are published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19, 2027.
-* 2.5.6 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
+  2. **Seeds 9–12:** the 4 group winners.
+  3. **Seeds 13–16:** the 4 group runners-up.
+* 2.5.3 Every group winner is seeded above every group runner-up. A runner-up with a better group-stage record than a group winner still receives the lower seed.
+* 2.5.4 **Ordering within a band:** Group winners are ranked against the other group winners, and runners-up against the other runners-up, using the following order:
+  1. Match wins.
+  2. Map difference.
+  3. Round difference.
+  4. Rounds won.
+  5. Pre-season seed (Section 2.4.5).
+  * 2.5.4.1 The head-to-head tiebreaker in Section 2.2.9 decides **group standings** — which team finishes first and which finishes second in its own group. The order above decides **Playoff seed order across groups**, where teams have no head-to-head result against one another.
+* 2.5.5 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9. Every UB Round of 16 match is a Playoff bye team against a group qualifier.
+* 2.5.6 **Group Separation:** Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the UB Final. If the standard pairing in 2.5.5 would place a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that resolves the conflict, and the swap is noted on the published bracket.
+* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending, on Seeding Day (Monday, January 18, 2027), before the UB Round of 16 window opens on Tuesday, January 19, 2027.
+* 2.5.8 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
 
 ---
 
@@ -240,7 +246,7 @@
 * 3.4.3 **BO5 Grand Final Veto Format:** A removes → B removes → A picks → B picks → A picks → B picks → Remaining map.
 * 3.4.4 In the Grand Final, the remaining unpicked map is awarded to the **Upper Bracket winner as its automatic map advantage**. This map is **not played**.
 * 3.4.5 The Upper Bracket winner begins the Grand Final with a **1–0 series lead**. The four picked maps are played in the order selected, and the first team to reach **3 total map wins**, including the awarded map advantage, wins the Grand Final.
-* 3.4.6 The higher-seeded team chooses whether to act first or second in the map veto. Team A is the team acting first, and Team B is the team acting second. In the Swiss Stage, the higher-seeded team is the team with the better pre-season seed. This applies to both BO3 matches and the BO5 Grand Final.
+* 3.4.6 The higher-seeded team chooses whether to act first or second in the map veto. Team A is the team acting first, and Team B is the team acting second. In the Group Stage, the higher-seeded team is the team with the better pre-season seed. This applies to both BO3 matches and the BO5 Grand Final.
 
 ### 3.5 Server Location
 
@@ -258,7 +264,7 @@
 
 ### 4.1 Match Scheduling
 
-* 4.1.1 **Swiss Stage:** Teams may play each Swiss match at any agreed time inside its two-day round window. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.5.
+* 4.1.1 **Group Stage:** Teams may play each group match at any agreed time inside its three-day round window, January 9 – January 17, 2027. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.4.
 * 4.1.2 **Default Match Time:** 8:00 PM CET.
 * 4.1.3 All times displayed in **Central European Time (CET)**.
 * 4.1.4 Matches must be scheduled and played between **12:00 PM and 2:00 AM CET the following morning**, unless otherwise approved by Crossfire administration. This daily scheduling window does not extend any round deadline or the tournament's announced end date.
@@ -267,7 +273,7 @@
 ### 4.2 Reschedules
 
 * 4.2.1 All reschedule requests must be sent via **match chat** in Discord server.
-* 4.2.2 **Swiss Stage:** Matches can be rescheduled to any time inside their own two-day round window with mutual team agreement. Swiss matches cannot be moved outside their round window; see Section 2.2.6.
+* 4.2.2 **Group Stage:** Matches can be rescheduled up until the final day of the Group Stage with mutual team agreement. A match displaced by another event or a conflict may be moved to any later date inside the Group Stage window with admin approval. All group matches must be complete by the end of **Sunday, January 17**; see Section 2.2.6.
 * 4.2.3 **Playoff Stage:** Reschedules permitted within the round window with **admin approval**. The UB Final may be moved forward to **Thursday, January 28**; see Section 2.3.8.
 * 4.2.4 **Teams are prohibited from requesting any match rescheduling changes within five (5) hours of the scheduled match start time.**
 
@@ -418,7 +424,7 @@
 
 * 8.3.1 Protests must be filed through **official Crossfire Discord ticket system**.
 * 8.3.2 Protests must include supporting evidence (screenshots, match links, or demo timestamps).
-* 8.3.3 Teams have up to **1 day after match concludes** to submit formal protest. In the Swiss Stage, a protest that could change the next round's pairings must be filed before those pairings are published.
+* 8.3.3 Teams have up to **1 day after match concludes** to submit formal protest.
 * 8.3.4 Appeals escalate from **Match Admin → Head Admin → Tournament Director**.
 * 8.3.5 Final decisions logged and archived for record-keeping.
 * 8.3.6 All public standings, results, and prize data posted on **X (Twitter) & Discord**.
@@ -456,13 +462,13 @@
 ## 10. Frequently Asked Questions
 
 **Q: How big is Europe Season 1 and how does the format work?**  
-A: **24 teams.** The top 8 VRS-seeded teams bye directly to the Playoffs. The other 16 play a five-round **Swiss Stage**: 3 wins and you advance, 3 losses and you are out. 8 teams qualify and join the 8 bye teams in a **16-team double-elimination bracket**, with a BO5 Grand Final and no bracket reset; see Section 2.
+A: **24 teams.** The top 8 VRS-seeded teams bye directly to the Playoffs. The other 16 are drawn into **4 groups of 4** and play three BO3 rounds, with no byes. The top 2 from each group (8 teams) advance and join the 8 bye teams in a **16-team double-elimination bracket**, with a BO5 Grand Final and no bracket reset; see Section 2.
 
-**Q: How does Swiss pairing work?**  
-A: Round 1 is seeded (9 v 17, 10 v 18, and so on through 16 v 24). After that you only play teams with the same record as you, ranked by Buchholz score and then pre-season seed, highest against lowest, and you never play the same team twice; see Section 2.2.7.
+**Q: How are the groups drawn?**  
+A: Seeds 9–24 are snake-seeded into four groups, so each group gets one team from each seeding band: Group A — seeds 9, 16, 17, 24; Group B — 10, 15, 18, 23; Group C — 11, 14, 19, 22; Group D — 12, 13, 20, 21. Inside a group you play every other team once; see Sections 2.2.5 and 2.4.3.
 
 **Q: When do we have to play our matches?**  
-A: Every round has a two-day window. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET**. Swiss matches cannot leave their window, because the next round is paired from the results; see Sections 2.2.5 and 4.1.
+A: Group rounds have three-day windows (Jan 9–11, Jan 12–14, Jan 15–17) and Playoff rounds two-day windows. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET** (Jan 10, Jan 13 and Jan 16 in the Group Stage). Everything in the Group Stage must be done by the end of **January 17**; see Sections 2.2.4 and 4.1.
 
 **Q: How big is the prize pool?**  
 A: **$5,000 USD**, paid to the top three — $3,000 / $1,500 / $500. It does not go down if teams withdraw or are disqualified; see Section 9.1.
@@ -486,7 +492,7 @@ A: The veto must start **30 minutes before** the scheduled match time. If your t
 A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
 
 **Q: When does registration open and close?**  
-A: It opens **December 23, 2026 at 8:00 PM CET** and closes **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Seeding and Swiss Round 1 pairings are published before Round 1 opens on January 9.
+A: It opens **December 23, 2026 at 8:00 PM CET** and closes **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Seeding and the group draws are published before Round 1 opens on January 9.
 
 **Q: How late can we ask for a reschedule?**  
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
@@ -495,10 +501,10 @@ A: No later than **five hours before** the scheduled match start time. Requests 
 A: Yes. The UB Final may be moved forward to **Thursday, January 28** if both teams agree and admins approve. Otherwise it is played on Friday, January 29; see Section 2.3.8.
 
 **Q: How are Playoff seeds decided?**  
-A: The 8 bye teams take seeds 1–8 in pre-season seed order. The 8 Swiss qualifiers take seeds 9–16, ranked by Swiss record (3–0, then 3–1, then 3–2), then Buchholz score, then round difference, then pre-season seed. The bracket is standard: 1 v 16, 2 v 15, and so on; see Section 2.5.
+A: The 8 bye teams take seeds 1–8 in pre-season seed order. The 4 group winners take seeds 9–12 and the 4 runners-up take seeds 13–16, so every group winner is seeded above every runner-up. Inside each band, teams are ranked by match wins, then map difference, then round difference, then rounds won, then pre-season seed. The bracket is standard (1 v 16, 2 v 15, and so on), and two teams from the same group are split into opposite halves so they cannot meet again before the UB Final; see Section 2.5.
 
 **Q: When are the Playoff bracket and seeds published?**  
-A: Once Swiss Round 5 is complete, and before the UB Round of 16 window opens on Tuesday, January 19.
+A: Within 24 hours of the Group Stage ending, on Seeding Day — Monday, January 18. No matches are played that day. The UB Round of 16 window opens on Tuesday, January 19.
 
 **Q: Can we change our substitutes during Playoffs?**  
 A: Yes. Teams may make a maximum of **2 substitute roster changes total** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player counts as one change. Every lineup must still satisfy the applicable three-of-five requirement.

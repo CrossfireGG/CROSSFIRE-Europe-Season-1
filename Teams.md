@@ -1,8 +1,8 @@
 # 👥 Crossfire Europe Season 1 - Teams & Rankings
 
-> **Seeding is not final yet.** This page is published in advance so teams can see exactly how Europe Season 1 seeding and Swiss pairings will be decided. Team names, VRS ranks, ESEA records, Playoff byes and Swiss Round 1 pairings are filled in after registration closes and before Swiss Round 1 begins.
+> **Seeding is not final yet.** This page is published in advance so teams can see exactly how Europe Season 1 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play a 16-team, five-round Swiss Stage from January 9 – 18, 2027. 8 teams qualify from the Swiss Stage into a 16-team double-elimination bracket, which runs January 19 – 31, 2027.
+> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 17, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 19 – 31, 2027. Playoff seeds and the bracket are published on Seeding Day, January 18, 2027.
 >
 > Seeding uses the fixed Valve Regional Standings (Europe) publication dated January 4, 2027.
 
@@ -23,13 +23,13 @@ Teams are ranked according to the Valve Regional Standings (Europe) publication 
 | 7 | _TBD_ | _TBD_ |
 | 8 | _TBD_ | _TBD_ |
 
-Additional VRS-matched teams beyond the top 8 are listed here once seeding is published. They are seeded ahead of all Non-VRS teams but play the Swiss Stage.
+Additional VRS-matched teams beyond the top 8 are listed here once seeding is published. They are seeded ahead of all Non-VRS teams but play the Group Stage.
 
 ---
 
 ## Playoff Bye Teams
 
-The top 8 seeded teams (all VRS-seeded, based on open registration, not invitations) receive a bye directly to the Playoffs and do not play in the Swiss Stage:
+The top 8 seeded teams (all VRS-seeded, based on open registration, not invitations) receive a bye directly to the Playoffs and do not play in the Group Stage:
 
 | Seed | Team Name | VRS Rank |
 |------|-----------|----------|
@@ -44,9 +44,9 @@ The top 8 seeded teams (all VRS-seeded, based on open registration, not invitati
 
 ---
 
-## Swiss Stage Teams
+## Group Stage Teams
 
-Seeds 9–24 play the Swiss Stage. Any VRS-matched teams outside the top 8 come first, then teams seeded by **European ESEA League Division and the most recent completed ESEA season's Win/Loss record** at signup close. Teams with no VRS match and no qualifying ESEA record are marked `*` as **Fresh Teams** and seeded last.
+Seeds 9–24 play the Group Stage. Any VRS-matched teams outside the top 8 come first, then teams seeded by **European ESEA League Division and the most recent completed ESEA season's Win/Loss record** at signup close. Teams with no VRS match and no qualifying ESEA record are marked `*` as **Fresh Teams** and seeded last.
 
 | Seed | Team Name | VRS Rank / ESEA Division | Record |
 |------|-----------|--------------------------|--------|
@@ -77,7 +77,7 @@ Seeds 9–24 play the Swiss Stage. Any VRS-matched teams outside the top 8 come 
 - Teams matching a Valve Regional Standings (VRS) Europe roster are seeded **first**, ordered by VRS standing (best to worst)
 - VRS status requires a **core of 3+ shared players** between a team's signed-up Europe Season 1 **starting roster** (Starters only; substitutes are not counted toward this core) and a single VRS roster entry. Organization/branding name is not used for matching, since orgs can rebrand between seasons
 - A team's registered name may differ from the VRS org name it matched. The *players*, not the name, establish VRS status
-- The **top 8 VRS-seeded teams** receive a bye directly to Playoffs (see Playoff Bye Teams above) and do not play in the Swiss Stage. This is a seeding outcome of open registration, not a separate invite
+- The **top 8 VRS-seeded teams** receive a bye directly to Playoffs (see Playoff Bye Teams above) and do not play in the Group Stage. This is a seeding outcome of open registration, not a separate invite
 
 ### Non-VRS Teams
 
@@ -93,62 +93,89 @@ Seeds 9–24 play the Swiss Stage. Any VRS-matched teams outside the top 8 come 
 
 ### Tournament Lock Notice
 
-To ensure **fair play and competitive integrity** for all participants, seeding is finalized prior to Swiss Round 1. Once published, no further seeding changes will be made.
+To ensure **fair play and competitive integrity** for all participants, seeding is finalized prior to Round 1. Once published, no further seeding or group changes will be made.
 
 ---
 
-## Swiss Stage
+## Group Stage Distribution
 
-| Swiss Stage Teams | Rounds | Match Type | Advance | Eliminated | Qualifiers |
-|-------------------|--------|------------|---------|------------|------------|
-| 16 (seeds 9–24) | 5 | BO3 | 3 wins | 3 losses | 8 |
+The top 8 seeds receive a bye directly to Playoffs and are not placed in a group.
 
-### Round 1 Pairings
+| Group Stage Teams | Groups | Rounds | Matches per team | Advance |
+|-------------------|--------|--------|------------------|---------|
+| 16 (seeds 9–24) | 4 × 4 | 3 (no byes) | 3 | Top 2 per group |
 
-Round 1 is paired by pre-season seed:
+### Group Round-Robin Pattern
 
-| Match | Pairing | Teams |
-|-------|---------|-------|
-| 1 | Seed 9 v Seed 17 | _TBD_ v _TBD_ |
-| 2 | Seed 10 v Seed 18 | _TBD_ v _TBD_ |
-| 3 | Seed 11 v Seed 19 | _TBD_ v _TBD_ |
-| 4 | Seed 12 v Seed 20 | _TBD_ v _TBD_ |
-| 5 | Seed 13 v Seed 21 | _TBD_ v _TBD_ |
-| 6 | Seed 14 v Seed 22 | _TBD_ v _TBD_ |
-| 7 | Seed 15 v Seed 23 | _TBD_ v _TBD_ |
-| 8 | Seed 16 v Seed 24 | _TBD_ v _TBD_ |
+**Seed positions 1–4** within each group follow this rotation, with every team playing all three rounds:
 
-### Rounds 2–5
+| Round | Window | Default Day | Matches |
+|-------|--------|-------------|---------|
+| Round 1 | Jan 9 – 11 | Sun, Jan 10 | 1 v 4, 2 v 3 |
+| Round 2 | Jan 12 – 14 | Wed, Jan 13 | 3 v 4, 1 v 2 |
+| Round 3 | Jan 15 – 17 | Sat, Jan 16 | 2 v 4, 1 v 3 |
 
-- Teams play only teams with the **same win–loss record**
-- Inside each record group, teams are ranked by **Buchholz score** (the sum of their opponents' current win–loss differences), then by pre-season seed, and the highest-ranked team plays the lowest-ranked team
-- **No rematches** — two teams never meet twice in the Swiss Stage
-- Pairings are published once every match of the previous round is complete
+### Group Assignments
 
-| Round | Window | Default Day | Record groups | Matches |
-|-------|--------|-------------|---------------|---------|
-| Round 1 | Jan 9 – 10 | Sun, Jan 10 | 0–0 | 8 |
-| Round 2 | Jan 11 – 12 | Tue, Jan 12 | 1–0, 0–1 | 8 |
-| Round 3 | Jan 13 – 14 | Thu, Jan 14 | 2–0, 1–1, 0–2 | 8 |
-| Round 4 | Jan 15 – 16 | Sat, Jan 16 | 2–1, 1–2 | 6 |
-| Round 5 | Jan 17 – 18 | Mon, Jan 18 | 2–2 | 3 |
+_Group draws are published after registration closes. The 4 groups below are filled in at that time._
 
-After Round 3, the two 3–0 teams advance and the two 0–3 teams are eliminated. After Round 4, three 3–1 teams advance and three 1–3 teams are eliminated. Round 5 decides the last three qualifiers.
+| Group | Seeds |
+|-------|-------|
+| **Group A** | 9, 16, 17, 24 |
+| **Group B** | 10, 15, 18, 23 |
+| **Group C** | 11, 14, 19, 22 |
+| **Group D** | 12, 13, 20, 21 |
 
-### Swiss Standings
+#### **Group A**
 
-_Filled in as the Swiss Stage is played._
+| Pos | Team | League/Points | Seed |
+|-----|------|----------------|------|
+| 1 | _TBD_ | _TBD_ | _TBD_ |
+| 2 | _TBD_ | _TBD_ | _TBD_ |
+| 3 | _TBD_ | _TBD_ | _TBD_ |
+| 4 | _TBD_ | _TBD_ | _TBD_ |
 
-| Team | Record | Buchholz | Round Diff | Status |
-|------|--------|----------|------------|--------|
-| _TBD_ | _TBD_ | _TBD_ | _TBD_ | _TBD_ |
+#### **Group B**
+
+| Pos | Team | League/Points | Seed |
+|-----|------|----------------|------|
+| 1 | _TBD_ | _TBD_ | _TBD_ |
+| 2 | _TBD_ | _TBD_ | _TBD_ |
+| 3 | _TBD_ | _TBD_ | _TBD_ |
+| 4 | _TBD_ | _TBD_ | _TBD_ |
+
+#### **Group C**
+
+| Pos | Team | League/Points | Seed |
+|-----|------|----------------|------|
+| 1 | _TBD_ | _TBD_ | _TBD_ |
+| 2 | _TBD_ | _TBD_ | _TBD_ |
+| 3 | _TBD_ | _TBD_ | _TBD_ |
+| 4 | _TBD_ | _TBD_ | _TBD_ |
+
+#### **Group D**
+
+| Pos | Team | League/Points | Seed |
+|-----|------|----------------|------|
+| 1 | _TBD_ | _TBD_ | _TBD_ |
+| 2 | _TBD_ | _TBD_ | _TBD_ |
+| 3 | _TBD_ | _TBD_ | _TBD_ |
+| 4 | _TBD_ | _TBD_ | _TBD_ |
+
+**Seeding Method:**
+
+- Seeds 1-8 (all VRS-seeded) bye directly to Playoffs and are not placed in a group
+- Seeds 9–24 are distributed across the 4 groups using a snake-seeding pattern, alternating direction each pass (Group A→D, then D→A, and so on), so each group gets one team from each seeding band. That is **four** passes of 4 (16 teams)
+
+This ensures balanced groups with mixed skill levels.
 
 ---
 
 ## Advancement
 
-- **8 teams advance** from the Swiss Stage, the first to reach 3 wins
+- **Top 2 teams from each of the 4 groups** advance to the Playoffs — 8 qualifiers
 - They join the **8 Playoff bye teams** for a **16-team double-elimination bracket**
+- **Group tiebreaker:** head-to-head result between tied teams is the primary tiebreaker, followed by round differential. This decides standings inside a group, including who finishes first and who finishes second
 
 ---
 
@@ -160,25 +187,35 @@ _Filled in as the Swiss Stage is played._
 
 | Seeds | Teams | Ordered by |
 |-------|-------|------------|
-| **1 – 8** | The 8 Playoff bye teams (top 8 pre-season seeds, who skip the Swiss Stage) | Pre-season seed order |
-| **9 – 16** | The 8 Swiss qualifiers | Swiss ranking below |
+| **1 – 8** | The 8 Playoff bye teams (top 8 pre-season seeds, who skip the Group Stage) | Pre-season seed order |
+| **9 – 12** | The 4 group winners | Group-stage ranking below |
+| **13 – 16** | The 4 group runners-up | Group-stage ranking below |
 
-### How Swiss qualifiers are ranked
+**Every group winner is seeded above every runner-up.** A runner-up with a better record than a group winner still gets the lower seed.
 
-1. **Swiss record** — 3–0 above 3–1 above 3–2
-2. **Buchholz score**
+### How teams are ranked within each tier
+
+Group winners are ranked against each other, and runners-up are ranked against each other. Ties are broken in this order:
+
+1. **Match wins**
+2. **Map difference**
 3. **Round difference**
-4. **Pre-season seed**
+4. **Rounds won**
+5. **Pre-season seed**
+
+Head-to-head is not used here — it decides standings *inside* a group (see Advancement above), while this order decides seed position *across* groups, where teams never played each other.
 
 ### The bracket
 
 - Standard pairing, so the top seed plays the bottom seed: **1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9**
-- Every UB Round of 16 match is a Playoff bye team against a Swiss qualifier
+- Every UB Round of 16 match is a Playoff bye team against a group qualifier
+- Two teams from the **same group** are placed in **opposite halves** of the bracket. They cannot meet again before the UB Final
+- If the standard pairing would put a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that fixes it, and the swap is noted on the published bracket
 - Grand Final is **BO5 with no bracket reset**; the Upper Bracket champion starts 1–0
 
 ### Publication
 
-Playoff seeds and the bracket are published once Swiss Round 5 is complete, and before the UB Round of 16 window opens on **Tuesday, January 19, 2027**. Once published, seeds and the bracket are final.
+Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on **Seeding Day, Monday, January 18, 2027**, when no matches are played. The UB Round of 16 window opens on Tuesday, January 19. Once published, seeds and the bracket are final.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
@@ -190,7 +227,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 - **Maximum roster:** 8 players (5 starters, 2 substitutes, 1 coach)
 - **Three-of-five rule:** at least 3 players from the team's five-player reference roster must play the entirety of every match
-- **Roster changes:** Allowed during the Swiss Stage, subject to admin approval; up to 2 substitute roster changes total per team during Playoffs (Sub 1 / Sub 2 slots only), subject to admin approval
+- **Roster changes:** Allowed during the Group Stage, subject to admin approval; up to 2 substitute roster changes total per team during Playoffs (Sub 1 / Sub 2 slots only), subject to admin approval
 - **Residency:** a majority of the starting lineup (3 of 5) must reside in Europe
 
 ### Eligibility
