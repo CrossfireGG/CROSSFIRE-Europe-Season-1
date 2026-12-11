@@ -235,7 +235,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 - ✅ FACEIT Anti-Cheat required for every player
 - ✅ No active VAC or platform bans on any player
 - ✅ Team captain designated from the starting lineup
-- ✅ Entry fee: $250 per team
+- ✅ Entry fee: $250 per team (no refunds)
 - ✅ Payment due immediately after registration submission
 
 ---

@@ -30,7 +30,7 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 - **Region:** Europe
 - **Location:** Online (FACEIT)
 - **Teams:** **24 teams** — 8 top-seeded teams receive a Playoff bye, and the remaining 16 play the Group Stage (4 groups of 4). All determined through open registration
-- **Entry Fee:** $250 per team
+- **Entry Fee:** $250 per team — **no refunds**
 - **Payment:** $250 per team, due immediately after registration submission
 - **Prize Pool:** **$5,000 USD**. See [Prize Pool](#prize-pool)
 - **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
@@ -46,7 +46,8 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 | **24 teams** | 8 | 16 | 4 groups × 4 teams, 3 rounds, top 2 advance | 8 | 16-team double elimination |
 
 - Registration stays open until all **24** slots are filled, and no later than **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**.
-- Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list**. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
+- Slots are filled in the order teams complete registration **and** payment. Once all 24 slots are filled, further teams may join a **reserve list** without paying. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published, and pay the entry fee only when they are brought in.
+- **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal.
 - If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Group Stage Round 1.
 
 ---

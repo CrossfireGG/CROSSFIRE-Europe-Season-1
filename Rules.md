@@ -69,11 +69,11 @@
   * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
 * 1.1.2 Crossfire GG Europe Season 1 is a VRS-aligned event. Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**.
-* 1.1.3 Entry fee is **$250 per team**. Entry fees are **non-refundable** for any reason unless otherwise stated by Crossfire administration.
+* 1.1.3 Entry fee is **$250 per team**. **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification, removal, or failure to play any match.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
 * 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Group Stage teams in 4 groups of 4.
-  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Any team beyond the 24th is placed on a **reserve list** and its entry fee is refunded, as an exception to Section 1.1.3. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
+  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Once all 24 slots are filled, further teams may join a **reserve list** without paying the entry fee. Reserve teams pay the entry fee only when they are brought in. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
   * 1.1.6.2 If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Group Stage Round 1.
 
 ### 1.2 Roster Submission Guidelines
@@ -490,6 +490,9 @@ A: The veto must start **30 minutes before** the scheduled match time. If your t
 
 **Q: How do we sign up?**  
 A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+
+**Q: Can we get a refund on the entry fee?**  
+A: No. Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal. Teams on the reserve list do not pay unless they are brought in; see Sections 1.1.3 and 1.1.6.1.
 
 **Q: When does registration open and close?**  
 A: It opens **December 25, 2026 at 8:00 PM CET** and closes **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)**, or earlier if all 24 slots fill first. Seeding and the group draws are published before Round 1 opens on January 9.
