@@ -109,7 +109,7 @@ The top 8 seeds receive a bye directly to Playoffs and are not placed in a group
 
 **Seed positions 1–4** within each group follow this rotation, with every team playing all three rounds:
 
-| Round | Window | Default Day | Matches |
+| Round | Window | Default Day (8:00 PM CET) | Matches |
 |-------|--------|-------------|---------|
 | Round 1 | Jan 9 – 10 | Sun, Jan 10 | 1 v 4, 2 v 3 |
 | Round 2 | Jan 11 – 12 | Tue, Jan 12 | 3 v 4, 1 v 2 |

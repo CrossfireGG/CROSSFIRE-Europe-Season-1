@@ -131,7 +131,7 @@ CrossfireGG does not enforce a full roster lock during the Group Stage. Teams ma
 
 **Round Windows:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at 8:00 PM CET.
 
-| Round | Window | Default Day | Matches |
+| Round | Window | Default Day (8:00 PM CET) | Matches |
 |-------|--------|-------------|---------|
 | Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
 | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
@@ -179,11 +179,11 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 - **Match Type:** All matches are Best-of-3 (BO3)
 - **Grand Final:** Best-of-5 (BO5), **no bracket reset**. The Upper Bracket Champion begins the Grand Final with a 1-0 map advantage
 - **Duration:** January 15 – January 24, 2027
-- Each match is played on its **default day** unless both teams agree on another time inside the round window, with admin approval
+- Each match is played on its **default day at 8:00 PM CET** unless both teams agree on another time inside the round window, with admin approval. Single-day rounds are played at 8:00 PM CET unless both teams agree on another time that day
 
 **Playoff Rounds:**
 
-| Round | Window | Default Day |
+| Round | Window | Default Day (8:00 PM CET) |
 |-------|--------|-------------|
 | UB Round of 16 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 |
 | UB Quarterfinals + LB Round 1 | Sunday, January 17 – Monday, January 18 | Monday, January 18 |

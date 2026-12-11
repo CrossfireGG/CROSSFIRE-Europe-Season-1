@@ -129,7 +129,7 @@
 * 2.2.3 **Duration:** Saturday, January 9 – Thursday, January 14, 2027.
 * 2.2.4 **Open Scheduling:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
 
-  | Round | Window | Default Day | Matches |
+  | Round | Window | Default Day (8:00 PM CET) | Matches |
   |-------|--------|-------------|---------|
   | Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
   | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
@@ -155,12 +155,12 @@
 * 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
 * 2.3.4 **Duration:** January 15 – January 24, 2027.
 * 2.3.5 **Grand Final:** There is **no bracket reset**. The Upper Bracket champion begins the Grand Final with a 1-0 map advantage; see Section 3.4.
-* 2.3.6 Each playoff match is played on its **default day** unless both teams agree on another time inside the round window. Reschedules inside the window require admin approval.
+* 2.3.6 Each playoff match is played on its **default day at 8:00 PM CET** unless both teams agree on another time inside the round window. Single-day rounds are played at 8:00 PM CET unless both teams agree on another time that day. Reschedules inside the window require admin approval.
 * 2.3.7 **Roster note:** Teams may make a maximum of **2 substitute roster changes total** during Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval; see Sections 1.3.5 and 1.4.1. Using an already registered substitute does not count toward this limit. Teams must field at least three players from their applicable fixed five-player reference roster for the entirety of every match.
 * 2.3.8 **UB Final Early Option:** The UB Final may be moved forward to **Thursday, January 21, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
 * 2.3.9 **Playoff Schedule:** All dates are 2027. The UB Round of 16 and UB Quarterfinals + LB Round 1 have two-day windows that default to day 2. Every round from the UB Semifinals + LB Round 2 on is played on a fixed single day.
 
-  | Round | Window | Default Day |
+  | Round | Window | Default Day (8:00 PM CET) |
   |-------|--------|-------------|
   | UB Round of 16 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 |
   | UB Quarterfinals + LB Round 1 | Sunday, January 17 – Monday, January 18 | Monday, January 18 |
@@ -265,7 +265,7 @@
 ### 4.1 Match Scheduling
 
 * 4.1.1 **Group Stage:** Teams may play each group match at any agreed time inside its two-day round window, January 9 – January 14, 2027. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.4.
-* 4.1.2 **Default Match Time:** 8:00 PM CET.
+* 4.1.2 **Default Match Time:** 8:00 PM CET for every Group Stage and Playoff match, including Finals weekend.
 * 4.1.3 All times displayed in **Central European Time (CET)**.
 * 4.1.4 Matches must be scheduled and played between **12:00 PM and 2:00 AM CET the following morning**, unless otherwise approved by Crossfire administration. This daily scheduling window does not extend any round deadline or the tournament's announced end date.
 * 4.1.5 **Playoff Stage:** Matches are played within their round window, on the default day for the round unless both teams agree on another time inside that window. Every round from January 19 on, including Finals weekend (January 22 – 24), is played on a fixed single day. See Sections 2.3.8 and 2.3.9.
