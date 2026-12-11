@@ -34,7 +34,7 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 - **Payment:** $250 per team, due immediately after registration submission
 - **Prize Pool:** **$5,000 USD**. See [Prize Pool](#prize-pool)
 - **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
-- **Registration Opens:** December 23, 2026, 8:00 PM CET
+- **Registration Opens:** December 25, 2026, 8:00 PM CET
 - **Registration Closes:** January 5, 2027, 8:00 PM CET — or earlier if all 24 slots are filled first
 
 ---
@@ -237,7 +237,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 3. **Submit the registration form** with your full roster, then pay the **$250** entry fee immediately. A slot is only held once registration **and** payment are complete
 4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
 
-Signups open **December 23, 2026 at 8:00 PM CET** and close **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
+Signups open **December 25, 2026 at 8:00 PM CET** and close **January 5, 2027 at 8:00 PM CET**, or earlier if all 24 slots fill first. Questions go through `🚨┃make-a-ticket`.
 
 ### Open Registration
 
@@ -270,7 +270,7 @@ Teams are seeded based on their standing in the VRS Leaderboard (Europe), using 
 
 | Date | Milestone |
 |------|-----------|
-| **December 23, 2026, 8:00 PM CET** | Signups Open in Discord `📖┃eu-season-1-info` |
+| **December 25, 2026, 8:00 PM CET** | Signups Open in Discord `📖┃eu-season-1-info` |
 | Rolling | Signups Close early once all 24 slots are filled |
 | **January 4, 2027** | VRS Publication Snapshot (fixed date used for all Europe Season 1 seeding) |
 | **January 5, 2027, 8:00 PM CET** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
