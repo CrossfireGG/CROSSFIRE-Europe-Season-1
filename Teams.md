@@ -274,7 +274,7 @@ For the latest team roster updates, changes, or withdrawals:
 ## Official Links
 
 - **FACEIT Hub:** [CrossfireGG](https://www.faceit.com/en/organizers/1b5c9ed3-5233-4c58-8761-78f6ef5a0fd9/CrossfireGG)
-- **Discord:** [Join Discord](https://discord.gg/PczPADKPvf) — registration and all Europe Season 1 signup info are in `📖┃eu-season-1-info`
+- **Discord:** [Join Discord](https://discord.gg/cS7w3HVzGh) — registration and all Europe Season 1 signup info are in `📖┃eu-season-1-info`
 - **Twitter (X):** [@PlayCrossFireGG](https://x.com/PlayCrossFireGG)
 - **Twitch:** [PlayCrossFire](https://www.twitch.tv/PlayCrossFire)
 - **Twitch (Secondary):** [playcrossfirecs2](https://www.twitch.tv/playcrossfirecs2)

@@ -66,7 +66,7 @@
 ### 1.1 Registration Payment/Fee
 
 * 1.1.1 All teams must register through the official Crossfire registration form.
-  * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
+  * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
 * 1.1.2 Crossfire GG Europe Season 1 is a VRS-aligned event. Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
 * 1.1.3 Entry fee is **$250 per team**. **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification, removal, or failure to play any match.
@@ -489,7 +489,7 @@ A: By European league division in the order **ECL > Advanced > Main > Intermedia
 A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
 
 **Q: How do we sign up?**  
-A: Join the official Crossfire GG Discord at [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+A: Join the official Crossfire GG Discord at [discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
 
 **Q: Can we get a refund on the entry fee?**  
 A: No. Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal. Teams on the reserve list do not pay unless they are brought in; see Sections 1.1.3 and 1.1.6.1.

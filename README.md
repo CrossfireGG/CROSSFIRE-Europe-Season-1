@@ -7,10 +7,10 @@
 
 ## Quick Links
 
-- **Europe Season 1 Registration:** Join the [Discord](https://discord.gg/PczPADKPvf), then go to `📖┃eu-season-1-info`
+- **Europe Season 1 Registration:** Join the [Discord](https://discord.gg/cS7w3HVzGh), then go to `📖┃eu-season-1-info`
 - **Entry Fee Payment:** Posted in `📖┃eu-season-1-info` on Discord
 - **Full Schedule:** [Schedule.md](Schedule.md) — every round, window and default day in one list
-- **Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
+- **Discord:** [discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh)
 - **Twitter (X):** [@PlayCrossFireGG](https://x.com/PlayCrossFireGG)
 - **Twitch:** [PlayCrossFire](https://www.twitch.tv/PlayCrossFire)
 - **Twitch (Secondary):** [playcrossfirecs2](https://www.twitch.tv/playcrossfirecs2)
@@ -34,7 +34,7 @@ CrossfireGG Europe operates as an open-registration Tier-2 structured competitio
 - **Entry Fee:** $250 per team — **no refunds**
 - **Payment:** $250 per team, due immediately after registration submission
 - **Prize Pool:** **$5,000 USD**. See [Prize Pool](#prize-pool)
-- **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/PczPADKPvf) and go to `📖┃eu-season-1-info` — all registration is handled there
+- **How to Sign Up:** Join the [Crossfire GG Discord](https://discord.gg/cS7w3HVzGh) and go to `📖┃eu-season-1-info` — all registration is handled there
 - **Registration Opens:** December 25, 2026, 8:00 PM CET
 - **Registration Closes:** January 6, 2027, 8:00 PM CET — or earlier if all 24 slots are filled first
 
@@ -234,7 +234,7 @@ Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
 **Registration runs through Discord.** There is no separate signup site — to enter Europe Season 1 a team must be in the Crossfire GG Discord.
 
-1. **Join the Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
+1. **Join the Discord:** [discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh)
 2. **Go to `📖┃eu-season-1-info`.** The registration form, the entry-fee payment method, and every signup announcement are posted in that channel
 3. **Submit the registration form** with your full roster, then pay the **$250** entry fee immediately. A slot is only held once registration **and** payment are complete
 4. **Request your team role** in `🙋┃role-request` so your captain gets access to match chat
