@@ -13,11 +13,14 @@ Every round has a window. Teams may play at any agreed time inside it. If the tw
 | Group Stage | Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 |
 | **Buffer Day** | **No games** — final standings, Playoff seeds and bracket published | **Friday, January 15** | — |
 | Playoffs | UB Round of 16 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
-| Playoffs | UB Quarterfinals + LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
-| Playoffs | UB Semifinals + LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+| Playoffs | UB Quarterfinals | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+| Playoffs | LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+| Playoffs | UB Semifinals | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+| Playoffs | LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
 | Playoffs | LB Round 3 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
 | Playoffs | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
-| Finals Weekend | UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
+| Finals Weekend | UB Final | **Friday, January 29** | Friday, January 29 |
+| Finals Weekend | LB Round 5 | **Friday, January 29** | Friday, January 29 |
 | Finals Weekend | LB Final | **Saturday, January 30** | Saturday, January 30 |
 | Finals Weekend | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
 

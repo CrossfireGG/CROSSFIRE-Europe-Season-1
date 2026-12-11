@@ -190,11 +190,14 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 | Round | Window | Default Day (8:00 PM CET) |
 |-------|--------|-------------|
 | UB Round of 16 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
-| UB Quarterfinals + LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
-| UB Semifinals + LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+| UB Quarterfinals | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+| LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+| UB Semifinals | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+| LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
 | LB Round 3 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
 | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
-| UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
+| UB Final | **Friday, January 29** | Friday, January 29 |
+| LB Round 5 | **Friday, January 29** | Friday, January 29 |
 | LB Final | **Saturday, January 30** | Saturday, January 30 |
 | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
 
@@ -281,7 +284,8 @@ Teams are seeded based on their standing in the VRS Leaderboard (Europe), using 
 | **January 14, 2027** | Group Stage Ends (Round 3) |
 | **January 15, 2027** | Buffer Day (no games; final standings, Playoff seeds and bracket published) |
 | **January 16, 2027** | Playoffs Begin (UB Round of 16) |
-| **January 29, 2027** | UB Final + LB Round 5 |
+| **January 29, 2027** | UB Final |
+| **January 29, 2027** | LB Round 5 |
 | **January 30, 2027** | LB Final |
 | **January 31, 2027** | Grand Final & Tournament Conclusion |
 
