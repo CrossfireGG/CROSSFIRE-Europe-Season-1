@@ -2,7 +2,7 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Europe Season 1 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 17, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 19 – 31, 2027. Playoff seeds and the bracket are published on Seeding Day, January 18, 2027.
+> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 14, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 15 – 24, 2027. Playoff seeds and the bracket are published as soon as the Group Stage ends on January 14, 2027.
 >
 > Seeding uses the fixed Valve Regional Standings (Europe) publication dated January 4, 2027.
 
@@ -111,9 +111,9 @@ The top 8 seeds receive a bye directly to Playoffs and are not placed in a group
 
 | Round | Window | Default Day | Matches |
 |-------|--------|-------------|---------|
-| Round 1 | Jan 9 – 11 | Sun, Jan 10 | 1 v 4, 2 v 3 |
-| Round 2 | Jan 12 – 14 | Wed, Jan 13 | 3 v 4, 1 v 2 |
-| Round 3 | Jan 15 – 17 | Sat, Jan 16 | 2 v 4, 1 v 3 |
+| Round 1 | Jan 9 – 10 | Sun, Jan 10 | 1 v 4, 2 v 3 |
+| Round 2 | Jan 11 – 12 | Tue, Jan 12 | 3 v 4, 1 v 2 |
+| Round 3 | Jan 13 – 14 | Thu, Jan 14 | 2 v 4, 1 v 3 |
 
 ### Group Assignments
 
@@ -215,7 +215,7 @@ Head-to-head is not used here — it decides standings *inside* a group (see Adv
 
 ### Publication
 
-Final standings, seeds and the bracket are published within **24 hours** of the Group Stage ending — on **Seeding Day, Monday, January 18, 2027**, when no matches are played. The UB Round of 16 window opens on Tuesday, January 19. Once published, seeds and the bracket are final.
+Final standings, seeds and the bracket are published as soon as the Group Stage ends on **Thursday, January 14, 2027**. The UB Round of 16 window opens on Friday, January 15. Once published, seeds and the bracket are final.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 

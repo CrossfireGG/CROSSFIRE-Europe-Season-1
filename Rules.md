@@ -3,7 +3,7 @@
 **Crossfire GG Europe, Season 1**  
 **Region:** Europe  
 **Format:** Online Tier 2 CS2 Tournament (VRS-aligned)  
-**Dates:** January 9 – January 31, 2027  
+**Dates:** January 9 – January 24, 2027  
 **Last Updated:** 12/09/2026
 
 ---
@@ -126,14 +126,14 @@
 
 * 2.2.1 **Format:** **4 Groups × 4 Teams** (16 teams in group stage). Seeds 9–24 play the Group Stage; seeds 1–8 bye to the Playoffs and are not placed in a group.
 * 2.2.2 **Match Type:** Round-Robin, Best-of-3 (BO3). Each team plays **three** matches (three rounds, no byes).
-* 2.2.3 **Duration:** Saturday, January 9 – Sunday, January 17, 2027.
-* 2.2.4 **Open Scheduling:** Every round has a three-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
+* 2.2.3 **Duration:** Saturday, January 9 – Thursday, January 14, 2027.
+* 2.2.4 **Open Scheduling:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
 
   | Round | Window | Default Day | Matches |
   |-------|--------|-------------|---------|
-  | Round 1 | Saturday, January 9 – Monday, January 11 | Sunday, January 10 | 8 |
-  | Round 2 | Tuesday, January 12 – Thursday, January 14 | Wednesday, January 13 | 8 |
-  | Round 3 | Friday, January 15 – Sunday, January 17 | Saturday, January 16 | 8 |
+  | Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
+  | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
+  | Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
 
 * 2.2.5 **Round-Robin Rotation:** Groups contain four teams, so every team plays in all three rounds. The rotation below is applied to each group's four seed positions:
 
@@ -143,8 +143,8 @@
   | Round 2 | 3 v 4, 1 v 2 |
   | Round 3 | 2 v 4, 1 v 3 |
 
-* 2.2.6 **Completion Deadline:** Every group match must be finished by the end of **Sunday, January 17, 2027**. A match that cannot be played inside its own round window may be moved to any later date inside the Group Stage window with admin approval, up to that deadline.
-* 2.2.7 **Seeding Day:** **Monday, January 18** is a no-game day, used to finalize group standings and Playoff seeding. No group or Playoff matches are played on this date. Final standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending; see Section 2.5.
+* 2.2.6 **Completion Deadline:** Every group match must be finished by the end of **Thursday, January 14, 2027**. A match that cannot be played inside its own round window may be moved to any later date inside the Group Stage window with admin approval, up to that deadline.
+* 2.2.7 **Playoff Seeds and Bracket:** Final group standings, Playoff seeds and the bracket are published as soon as Round 3 is complete, before the Playoffs begin on Friday, January 15, 2027; see Section 2.5.
 * 2.2.8 **Advancement:** Top 2 teams from each group advance to Playoffs (8 teams).
 * 2.2.9 **Tiebreakers:** Head-to-Head result between tied teams is the **primary tiebreaker**, followed by round differential / other standard metrics. This decides standings **inside a group**, including which team finishes first and which finishes second. Seed order **across groups** is set separately by Section 2.5.
 
@@ -153,23 +153,23 @@
 * 2.3.1 **Format:** 16-Team Double Elimination Bracket.
 * 2.3.2 **Composition:** 8 teams qualified from the Group Stage (top 2 per group) + 8 top-seeded teams that received a Playoff bye.
 * 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
-* 2.3.4 **Duration:** January 19 – January 31, 2027.
+* 2.3.4 **Duration:** January 15 – January 24, 2027.
 * 2.3.5 **Grand Final:** There is **no bracket reset**. The Upper Bracket champion begins the Grand Final with a 1-0 map advantage; see Section 3.4.
 * 2.3.6 Each playoff match is played on its **default day** unless both teams agree on another time inside the round window. Reschedules inside the window require admin approval.
 * 2.3.7 **Roster note:** Teams may make a maximum of **2 substitute roster changes total** during Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval; see Sections 1.3.5 and 1.4.1. Using an already registered substitute does not count toward this limit. Teams must field at least three players from their applicable fixed five-player reference roster for the entirety of every match.
-* 2.3.8 **UB Final Early Option:** The UB Final may be moved forward to **Thursday, January 28, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
-* 2.3.9 **Playoff Schedule:** All dates are 2027. Two-day windows default to day 2. Finals weekend is played on fixed single days.
+* 2.3.8 **UB Final Early Option:** The UB Final may be moved forward to **Thursday, January 21, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
+* 2.3.9 **Playoff Schedule:** All dates are 2027. The UB Round of 16 and UB Quarterfinals + LB Round 1 have two-day windows that default to day 2. Every round from the UB Semifinals + LB Round 2 on is played on a fixed single day.
 
   | Round | Window | Default Day |
   |-------|--------|-------------|
-  | UB Round of 16 | Tuesday, January 19 – Wednesday, January 20 | Wednesday, January 20 |
-  | UB Quarterfinals + LB Round 1 | Thursday, January 21 – Friday, January 22 | Friday, January 22 |
-  | UB Semifinals + LB Round 2 | Saturday, January 23 – Sunday, January 24 | Sunday, January 24 |
-  | LB Round 3 | Monday, January 25 – Tuesday, January 26 | Tuesday, January 26 |
-  | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
-  | UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
-  | LB Final | **Saturday, January 30** | Saturday, January 30 |
-  | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
+  | UB Round of 16 | Friday, January 15 – Saturday, January 16 | Saturday, January 16 |
+  | UB Quarterfinals + LB Round 1 | Sunday, January 17 – Monday, January 18 | Monday, January 18 |
+  | UB Semifinals + LB Round 2 | **Tuesday, January 19** | Tuesday, January 19 |
+  | LB Round 3 | **Wednesday, January 20** | Wednesday, January 20 |
+  | LB Round 4 | **Thursday, January 21** | Thursday, January 21 |
+  | UB Final + LB Round 5 | **Friday, January 22** | Friday, January 22 |
+  | LB Final | **Saturday, January 23** | Saturday, January 23 |
+  | Grand Final (BO5) | **Sunday, January 24** | Sunday, January 24 |
 
 * 2.3.10 **Bracket Flow:**
   * UB Round of 16 losers (8) play **LB Round 1**.
@@ -210,7 +210,7 @@
   * 2.5.4.1 The head-to-head tiebreaker in Section 2.2.9 decides **group standings** — which team finishes first and which finishes second in its own group. The order above decides **Playoff seed order across groups**, where teams have no head-to-head result against one another.
 * 2.5.5 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9. Every UB Round of 16 match is a Playoff bye team against a group qualifier.
 * 2.5.6 **Group Separation:** Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the UB Final. If the standard pairing in 2.5.5 would place a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that resolves the conflict, and the swap is noted on the published bracket.
-* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published within **24 hours** of the Group Stage ending, on Seeding Day (Monday, January 18, 2027), before the UB Round of 16 window opens on Tuesday, January 19, 2027.
+* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published as soon as Group Stage Round 3 is complete (Thursday, January 14, 2027), before the UB Round of 16 window opens on Friday, January 15, 2027.
 * 2.5.8 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
 
 ---
@@ -264,17 +264,17 @@
 
 ### 4.1 Match Scheduling
 
-* 4.1.1 **Group Stage:** Teams may play each group match at any agreed time inside its three-day round window, January 9 – January 17, 2027. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.4.
+* 4.1.1 **Group Stage:** Teams may play each group match at any agreed time inside its two-day round window, January 9 – January 14, 2027. If the two teams cannot agree on a time, the match is played on the default day (day 2 of the window); see Section 2.2.4.
 * 4.1.2 **Default Match Time:** 8:00 PM CET.
 * 4.1.3 All times displayed in **Central European Time (CET)**.
 * 4.1.4 Matches must be scheduled and played between **12:00 PM and 2:00 AM CET the following morning**, unless otherwise approved by Crossfire administration. This daily scheduling window does not extend any round deadline or the tournament's announced end date.
-* 4.1.5 **Playoff Stage:** Matches are played within their round window, on the default day for the round unless both teams agree on another time inside that window. Finals weekend (January 29 – 31) is played on fixed single days. See Sections 2.3.8 and 2.3.9.
+* 4.1.5 **Playoff Stage:** Matches are played within their round window, on the default day for the round unless both teams agree on another time inside that window. Every round from January 19 on, including Finals weekend (January 22 – 24), is played on a fixed single day. See Sections 2.3.8 and 2.3.9.
 
 ### 4.2 Reschedules
 
 * 4.2.1 All reschedule requests must be sent via **match chat** in Discord server.
-* 4.2.2 **Group Stage:** Matches can be rescheduled up until the final day of the Group Stage with mutual team agreement. A match displaced by another event or a conflict may be moved to any later date inside the Group Stage window with admin approval. All group matches must be complete by the end of **Sunday, January 17**; see Section 2.2.6.
-* 4.2.3 **Playoff Stage:** Reschedules permitted within the round window with **admin approval**. The UB Final may be moved forward to **Thursday, January 28**; see Section 2.3.8.
+* 4.2.2 **Group Stage:** Matches can be rescheduled up until the final day of the Group Stage with mutual team agreement. A match displaced by another event or a conflict may be moved to any later date inside the Group Stage window with admin approval. All group matches must be complete by the end of **Thursday, January 14**; see Section 2.2.6.
+* 4.2.3 **Playoff Stage:** Reschedules permitted within the round window with **admin approval**. The UB Final may be moved forward to **Thursday, January 21**; see Section 2.3.8.
 * 4.2.4 **Teams are prohibited from requesting any match rescheduling changes within five (5) hours of the scheduled match start time.**
 
 ### 4.3 Punctuality and Forfeits
@@ -468,7 +468,7 @@ A: **24 teams.** The top 8 VRS-seeded teams bye directly to the Playoffs. The ot
 A: Seeds 9–24 are snake-seeded into four groups, so each group gets one team from each seeding band: Group A — seeds 9, 16, 17, 24; Group B — 10, 15, 18, 23; Group C — 11, 14, 19, 22; Group D — 12, 13, 20, 21. Inside a group you play every other team once; see Sections 2.2.5 and 2.4.3.
 
 **Q: When do we have to play our matches?**  
-A: Group rounds have three-day windows (Jan 9–11, Jan 12–14, Jan 15–17) and Playoff rounds two-day windows. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET** (Jan 10, Jan 13 and Jan 16 in the Group Stage). Everything in the Group Stage must be done by the end of **January 17**; see Sections 2.2.4 and 4.1.
+A: Group rounds have two-day windows (Jan 9–10, Jan 11–12, Jan 13–14), and so do the first two Playoff rounds. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET** (Jan 10, Jan 12 and Jan 14 in the Group Stage). Everything in the Group Stage must be done by the end of **January 14**. From January 19 on, every Playoff round is played on a fixed day; see Sections 2.2.4, 2.3.9 and 4.1.
 
 **Q: How big is the prize pool?**  
 A: **$5,000 USD**, paid to the top three — $3,000 / $1,500 / $500. It does not go down if teams withdraw or are disqualified; see Section 9.1.
@@ -498,13 +498,13 @@ A: It opens **December 25, 2026 at 8:00 PM CET** and closes **January 7, 2027, 8
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
 
 **Q: Can the UB Final be played early?**  
-A: Yes. The UB Final may be moved forward to **Thursday, January 28** if both teams agree and admins approve. Otherwise it is played on Friday, January 29; see Section 2.3.8.
+A: Yes. The UB Final may be moved forward to **Thursday, January 21** if both teams agree and admins approve. Otherwise it is played on Friday, January 22; see Section 2.3.8.
 
 **Q: How are Playoff seeds decided?**  
 A: The 8 bye teams take seeds 1–8 in pre-season seed order. The 4 group winners take seeds 9–12 and the 4 runners-up take seeds 13–16, so every group winner is seeded above every runner-up. Inside each band, teams are ranked by match wins, then map difference, then round difference, then rounds won, then pre-season seed. The bracket is standard (1 v 16, 2 v 15, and so on), and two teams from the same group are split into opposite halves so they cannot meet again before the UB Final; see Section 2.5.
 
 **Q: When are the Playoff bracket and seeds published?**  
-A: Within 24 hours of the Group Stage ending, on Seeding Day — Monday, January 18. No matches are played that day. The UB Round of 16 window opens on Tuesday, January 19.
+A: As soon as Group Stage Round 3 is complete on Thursday, January 14. The UB Round of 16 window opens on Friday, January 15.
 
 **Q: Can we change our substitutes during Playoffs?**  
 A: Yes. Teams may make a maximum of **2 substitute roster changes total** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player counts as one change. Every lineup must still satisfy the applicable three-of-five requirement.
