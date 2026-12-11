@@ -138,7 +138,9 @@ CrossfireGG does not enforce a full roster lock during the Group Stage. Teams ma
 | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
 | Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
 
-**Every group match must be finished by the end of Thursday, January 14.** Final standings, Playoff seeds and the bracket are published as soon as Round 3 is complete, before the Playoffs begin on Friday, January 15.
+**Every group match must be finished by the end of Thursday, January 14.**
+
+**Buffer Day — No Games:** **Friday, January 15** is a no-game day between the Group Stage and the Playoffs. Final standings, Playoff seeds and the bracket are published on this day, before the Playoffs begin on Saturday, January 16.
 
 ### Group Round-Robin Pattern
 
@@ -179,14 +181,14 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 - **Field:** 8 teams qualify through the Group Stage (top 2 per group) + 8 top-seeded teams bye directly in
 - **Match Type:** All matches are Best-of-3 (BO3)
 - **Grand Final:** Best-of-5 (BO5), **no bracket reset**. The Upper Bracket Champion begins the Grand Final with a 1-0 map advantage
-- **Duration:** January 15 – January 31, 2027
+- **Duration:** January 16 – January 31, 2027
 - Each match is played on its **default day at 8:00 PM CET** unless both teams agree on another time inside the round window, with admin approval. Single-day rounds are played at 8:00 PM CET unless both teams agree on another time that day
 
 **Playoff Rounds:**
 
 | Round | Window | Default Day (8:00 PM CET) |
 |-------|--------|-------------|
-| UB Round of 16 | Friday, January 15 – Sunday, January 17 | Saturday, January 16 |
+| UB Round of 16 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
 | UB Quarterfinals + LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
 | UB Semifinals + LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
 | LB Round 3 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
@@ -219,7 +221,7 @@ Full team-by-team seeding and group assignments are published in [Teams and Rank
 
 **The bracket.** Standard pairing, top seed against bottom seed: **1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9**. Every UB Round of 16 match is a bye team against a group qualifier. Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the UB Final.
 
-**Publication.** Final standings, seeds and the bracket are published as soon as Group Stage Round 3 is complete (Thursday, January 14), before the UB Round of 16 window opens on Friday, January 15.
+**Publication.** Final standings, seeds and the bracket are published on the Buffer Day, Friday, January 15, before the UB Round of 16 window opens on Saturday, January 16.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
@@ -275,8 +277,9 @@ Teams are seeded based on their standing in the VRS Leaderboard (Europe), using 
 | **January 7, 2027, 8:00 PM EST (January 8, 2:00 AM CET)** | Hard Signup Deadline (signups close at this time regardless of remaining slots) |
 | **Before January 9, 2027** | Seeding, VRS Lookup, Playoff Byes and Group Draws Published |
 | **January 9, 2027** | Group Stage Begins (Round 1 window opens) |
-| **January 14, 2027** | Group Stage Ends (Round 3); final standings, Playoff seeds and bracket published |
-| **January 15, 2027** | Playoffs Begin (UB Round of 16) |
+| **January 14, 2027** | Group Stage Ends (Round 3) |
+| **January 15, 2027** | Buffer Day (no games; final standings, Playoff seeds and bracket published) |
+| **January 16, 2027** | Playoffs Begin (UB Round of 16) |
 | **January 29, 2027** | UB Final + LB Round 5 |
 | **January 30, 2027** | LB Final |
 | **January 31, 2027** | Grand Final & Tournament Conclusion |
@@ -357,7 +360,7 @@ Platform, match settings, anti-cheat, roster and VRS integrity rules are **the s
 
 ### Schedule
 
-- **Europe Season 1** runs over **three weeks**, January 9 – 31, 2027. Group Stage rounds have **two-day windows**, Playoff rounds up to LB Round 4 have **two- or three-day windows**, and the **default day is day 2** of the window. Finals weekend (UB Final + LB Round 5, LB Final, Grand Final) is played on fixed single days, January 29 – 31, and the UB Final may be moved forward to Thursday, January 28.
+- **Europe Season 1** runs over **three weeks**, January 9 – 31, 2027. Group Stage rounds have **two-day windows**, Playoff rounds up to LB Round 4 have **two- or three-day windows**, and the **default day is day 2** of the window. **Friday, January 15** is a no-game Buffer Day between the Group Stage and the Playoffs. Finals weekend (UB Final + LB Round 5, LB Final, Grand Final) is played on fixed single days, January 29 – 31, and the UB Final may be moved forward to Thursday, January 28.
 
 ---
 
