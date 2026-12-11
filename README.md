@@ -9,6 +9,7 @@
 
 - **Europe Season 1 Registration:** Join the [Discord](https://discord.gg/PczPADKPvf), then go to `📖┃eu-season-1-info`
 - **Entry Fee Payment:** Posted in `📖┃eu-season-1-info` on Discord
+- **Full Schedule:** [Schedule.md](Schedule.md) — every round, window and default day in one list
 - **Discord:** [discord.gg/PczPADKPvf](https://discord.gg/PczPADKPvf)
 - **Twitter (X):** [@PlayCrossFireGG](https://x.com/PlayCrossFireGG)
 - **Twitch:** [PlayCrossFire](https://www.twitch.tv/PlayCrossFire)
@@ -367,6 +368,7 @@ Platform, match settings, anti-cheat, roster and VRS integrity rules are **the s
 ## Documentation
 
 - [Tournament Rules and Regulations](Rules.md): the full Europe Season 1 rulebook
+- [Full Schedule](Schedule.md): every round, window and default day in one list
 - [Teams and Rankings](Teams.md): seeding, Playoff byes, and Group Stage assignments
 - [Co-Streaming Guidelines](Co-Streaming%20Guidelines): approval and conduct rules for co-streamers
 

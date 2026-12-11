@@ -266,6 +266,7 @@ For the latest team roster updates, changes, or withdrawals:
 
 - [Tournament Rules and Regulations](Rules.md) - Complete tournament rules including VRS seeding, roster rules, and match format
 - [Main Page](README.md) - Tournament overview and quick links
+- [Full Schedule](Schedule.md) - Every round, window and default day in one list
 - [Co-Streaming Guidelines](Co-Streaming%20Guidelines) - Approval and conduct rules for co-streamers
 
 ---
