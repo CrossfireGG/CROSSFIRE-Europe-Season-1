@@ -68,7 +68,7 @@
 * 1.1.1 All teams must register through the official Crossfire registration form.
   * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
-* 1.1.2 Crossfire GG Europe Season 1 is a VRS Enabled event (VRS not guaranteed; see Section 2.1.1). Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
+* 1.1.2 Crossfire GG Europe Season 1 is a VRS Enabled event (VRS not guaranteed; see Section 2.1.1). Registration opens **December 26, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
 * 1.1.3 Entry fee is **$250 per team**. **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification, removal, or failure to play any match.
 * 1.1.4 For slots 1–16, payment is **due immediately after registration submission** via the official payment method. For slots 17–24, payment is due only once all 24 slots are filled; see Section 1.1.6. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
@@ -527,7 +527,7 @@ A: Join the official Crossfire GG Discord at [discord.gg/cS7w3HVzGh](https://dis
 A: No. Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal. Teams on the 24-team list do not pay unless all 24 slots fill, and teams on the reserve list do not pay unless they are brought in; see Sections 1.1.3 and 1.1.6.
 
 **Q: When does registration open and close?**  
-A: It opens **December 25, 2026 at 8:00 PM CET** and closes **January 6, 2027, 8:00 PM CET**, or earlier if all 24 slots fill first. The field size (16 or 24) and the prize pool are locked in at that point, and seeding and the group draws are published before Round 1 opens on January 9.
+A: It opens **December 26, 2026 at 8:00 PM CET** and closes **January 6, 2027, 8:00 PM CET**, or earlier if all 24 slots fill first. The field size (16 or 24) and the prize pool are locked in at that point, and seeding and the group draws are published before Round 1 opens on January 9.
 
 **Q: How late can we ask for a reschedule?**  
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
