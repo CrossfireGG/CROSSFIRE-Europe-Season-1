@@ -2,7 +2,7 @@
 
 **Crossfire GG Europe, Season 1**  
 **Region:** Europe  
-**Format:** Online Tier 2 CS2 Tournament (VRS-aligned)  
+**Format:** Online Tier 2 CS2 Tournament (VRS Enabled, not guaranteed)  
 **Dates:** January 9 – January 31, 2027  
 **Last Updated:** 12/09/2026
 
@@ -68,7 +68,7 @@
 * 1.1.1 All teams must register through the official Crossfire registration form.
   * 1.1.1.1 Registration is handled entirely through the official Crossfire GG Discord ([discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh)). To sign up, a team must join the Discord and go to the **`📖┃eu-season-1-info`** channel, where the registration form, the entry-fee payment method and all signup announcements are posted.
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
-* 1.1.2 Crossfire GG Europe Season 1 is a VRS-aligned event. Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
+* 1.1.2 Crossfire GG Europe Season 1 is a VRS Enabled event (VRS not guaranteed; see Section 2.1.1). Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
 * 1.1.3 Entry fee is **$250 per team**. **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification, removal, or failure to play any match.
 * 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
@@ -115,7 +115,7 @@
 
 ### 2.1 Tournament Overview
 
-* 2.1.1 **Tournament Type:** Tier 2, VRS-aligned, structured to maintain VRS competitive integrity.
+* 2.1.1 **Tournament Type:** Tier 2, **VRS Enabled (not guaranteed)**. Europe Season 1 is set up to meet Valve Regional Standings (VRS) requirements, but whether its results count toward VRS is decided by Valve and is not guaranteed. VRS-based seeding (Section 2.4) applies either way.
 * 2.1.2 **Total Teams:** **24** — 16 Group Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
 * 2.1.3 **Total Matches:** **54** — 24 in the Group Stage and 30 in the Playoffs.
 * 2.1.4 **Prize Pool:** **$5,000 USD**; see Section 9.1.
@@ -472,6 +472,9 @@ A: Group rounds have two-day windows (Jan 9–10, Jan 11–12, Jan 13–14), and
 
 **Q: How big is the prize pool?**  
 A: **$5,000 USD**, paid to the top three — $3,000 / $1,500 / $500. It does not go down if teams withdraw or are disqualified; see Section 9.1.
+
+**Q: Will Europe Season 1 count toward VRS?**  
+A: The event is VRS Enabled, but VRS is **not guaranteed**. It is set up to meet Valve's VRS requirements, and Valve decides whether its results count. VRS-based seeding applies either way; see Section 2.1.1.
 
 **Q: Do all players need a FACEIT account?**  
 A: Yes. FACEIT AC is mandatory for every player.

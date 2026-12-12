@@ -1,7 +1,7 @@
 # Crossfire GG Europe
 
 **Online Tier-2 CS2 Tournament** | January 9 – January 31, 2027
-**VRS-Aligned Event.** Structured in alignment with Valve Regional Standings (VRS) integrity guidelines
+**VRS Enabled (not guaranteed).** Europe Season 1 is set up to meet Valve Regional Standings (VRS) requirements, but whether its results count toward VRS is decided by Valve and is not guaranteed.
 
 ---
 
@@ -21,13 +21,13 @@
 
 ## Tournament Classification
 
-CrossfireGG Europe operates as an open-registration Tier-2 structured competition. **Europe Season 1 is run in alignment with Valve Regional Standings (VRS) integrity guidance.** Valve Regional Standings (VRS) are referenced for seeding integrity and competitive structure. This event does **NOT** utilize Direct VRS Invites. Every team enters through fully open registration, and the top 8 seeded teams (determined by VRS Europe rank) receive a bye directly to the Playoffs as a seeding outcome, not an invitation. This is **not a casual or community cup**; it is a professionally-operated tournament adhering to competitive Counter-Strike 2 standards.
+CrossfireGG Europe operates as an open-registration Tier-2 structured competition. **Europe Season 1 is VRS Enabled, but VRS is not guaranteed:** the event is run to Valve Regional Standings (VRS) integrity guidance, and whether its results count toward VRS is decided by Valve. Valve Regional Standings (VRS) are referenced for seeding integrity and competitive structure. This event does **NOT** utilize Direct VRS Invites. Every team enters through fully open registration, and the top 8 seeded teams (determined by VRS Europe rank) receive a bye directly to the Playoffs as a seeding outcome, not an invitation. This is **not a casual or community cup**; it is a professionally-operated tournament adhering to competitive Counter-Strike 2 standards.
 
 ### Key Information
 
 - **Europe Season 1 Dates:** January 9 – January 31, 2027
 - **Game:** Counter-Strike 2 (CS2)
-- **Tournament Type:** Online Tier-2, VRS-Aligned, structured in alignment with Valve Regional Standings (VRS) integrity guidelines
+- **Tournament Type:** Online Tier-2, VRS Enabled (not guaranteed)
 - **Region:** Europe
 - **Location:** Online (FACEIT)
 - **Teams:** **24 teams** — 8 top-seeded teams receive a Playoff bye, and the remaining 16 play the Group Stage (4 groups of 4). All determined through open registration
