@@ -2,7 +2,7 @@
 
 > **Seeding is not final yet.** This page is published in advance so teams can see exactly how Europe Season 1 seeding and group assignments will be decided. Team names, VRS ranks, ESEA records, Playoff byes and group draws are filled in after registration closes and before Group Stage Round 1 begins.
 >
-> **Field:** **24 teams.** Seeds 1–8 bye directly to the Playoffs. Seeds 9–24 play the Group Stage in 4 groups of 4 from January 9 – 14, 2027. The top 2 per group (8 teams) advance into a 16-team double-elimination bracket, which runs January 16 – 31, 2027, after a no-game Buffer Day on January 15. Playoff seeds and the bracket are published on the Buffer Day.
+> **Field:** **16 or 24 teams**, decided when registration closes on January 6, 2027, with nothing in between. Seeds 1–8 bye directly to the Playoffs at either size. At **24 teams**, seeds 9–24 play the Group Stage in 4 groups of 4 and the top 2 per group (8 teams) advance into a **16-team** double-elimination bracket. At **16 teams**, seeds 9–16 play in 2 groups of 4 and the top 2 per group (4 teams) advance into a **12-team** double-elimination bracket. The Group Stage runs January 9 – 14, 2027, and the Playoffs run January 16 – 31, 2027, after a no-game Buffer Day on January 15. Playoff seeds and the bracket are published on the Buffer Day.
 >
 > Seeding uses the fixed Valve Regional Standings (Europe) publication dated January 4, 2027.
 
@@ -46,7 +46,7 @@ The top 8 seeded teams (all VRS-seeded, based on open registration, not invitati
 
 ## Group Stage Teams
 
-Seeds 9–24 play the Group Stage. Any VRS-matched teams outside the top 8 come first, then teams seeded by **European ESEA League Division and the most recent completed ESEA season's Win/Loss record** at signup close. Teams with no VRS match and no qualifying ESEA record are marked `*` as **Fresh Teams** and seeded last.
+Seeds 9–24 (24 teams) or 9–16 (16 teams) play the Group Stage. Seeds 17–24 exist only at a 24-team field. Any VRS-matched teams outside the top 8 come first, then teams seeded by **European ESEA League Division and the most recent completed ESEA season's Win/Loss record** at signup close. Teams with no VRS match and no qualifying ESEA record are marked `*` as **Fresh Teams** and seeded last.
 
 | Seed | Team Name | VRS Rank / ESEA Division | Record |
 |------|-----------|--------------------------|--------|
@@ -103,7 +103,8 @@ The top 8 seeds receive a bye directly to Playoffs and are not placed in a group
 
 | Group Stage Teams | Groups | Rounds | Matches per team | Advance |
 |-------------------|--------|--------|------------------|---------|
-| 16 (seeds 9–24) | 4 × 4 | 3 (no byes) | 3 | Top 2 per group |
+| **24 teams:** 16 (seeds 9–24) | 4 × 4 | 3 (no byes) | 3 | Top 2 per group (8) |
+| **16 teams:** 8 (seeds 9–16) | 2 × 4 | 3 (no byes) | 3 | Top 2 per group (4) |
 
 ### Group Round-Robin Pattern
 
@@ -117,14 +118,16 @@ The top 8 seeds receive a bye directly to Playoffs and are not placed in a group
 
 ### Group Assignments
 
-_Group draws are published after registration closes. The 4 groups below are filled in at that time._
+_Group draws are published after registration closes. The groups below are filled in at that time._
 
-| Group | Seeds |
-|-------|-------|
-| **Group A** | 9, 16, 17, 24 |
-| **Group B** | 10, 15, 18, 23 |
-| **Group C** | 11, 14, 19, 22 |
-| **Group D** | 12, 13, 20, 21 |
+_**Groups C and D exist only at a 24-team field.** At a 16-team field there are two groups, A and B._
+
+| Group | Seeds (24 teams) | Seeds (16 teams) |
+|-------|------------------|------------------|
+| **Group A** | 9, 16, 17, 24 | 9, 12, 13, 16 |
+| **Group B** | 10, 15, 18, 23 | 10, 11, 14, 15 |
+| **Group C** | 11, 14, 19, 22 | — |
+| **Group D** | 12, 13, 20, 21 | — |
 
 #### **Group A**
 
@@ -165,7 +168,7 @@ _Group draws are published after registration closes. The 4 groups below are fil
 **Seeding Method:**
 
 - Seeds 1-8 (all VRS-seeded) bye directly to Playoffs and are not placed in a group
-- Seeds 9–24 are distributed across the 4 groups using a snake-seeding pattern, alternating direction each pass (Group A→D, then D→A, and so on), so each group gets one team from each seeding band. That is **four** passes of 4 (16 teams)
+- The remaining seeds are distributed across the groups using a snake-seeding pattern, alternating direction each pass, so each group gets one team from each seeding band. That is **four** passes of 4 at a 24-team field (Group A→D, then D→A) and **four** passes of 2 at a 16-team field (Group A→B, then B→A)
 
 This ensures balanced groups with mixed skill levels.
 
@@ -173,23 +176,23 @@ This ensures balanced groups with mixed skill levels.
 
 ## Advancement
 
-- **Top 2 teams from each of the 4 groups** advance to the Playoffs — 8 qualifiers
-- They join the **8 Playoff bye teams** for a **16-team double-elimination bracket**
+- **Top 2 teams from each group** advance to the Playoffs — 8 qualifiers at 24 teams, 4 qualifiers at 16 teams
+- They join the **8 Playoff bye teams** for a **16-team** (24 teams) or **12-team** (16 teams) **double-elimination bracket**
 - **Group tiebreaker:** head-to-head result between tied teams is the primary tiebreaker, followed by round differential. This decides standings inside a group, including who finishes first and who finishes second
 
 ---
 
 ## Playoff Seeding
 
-**16 teams make the Playoffs.** Seeds decide who plays who in the UB Round of 16.
+**16 teams make the Playoffs at a 24-team field, 12 at a 16-team field.** Seeds decide the opening Playoff pairings.
 
 ### How teams qualify and where they start
 
-| Seeds | Teams | Ordered by |
-|-------|-------|------------|
-| **1 – 8** | The 8 Playoff bye teams (top 8 pre-season seeds, who skip the Group Stage) | Pre-season seed order |
-| **9 – 12** | The 4 group winners | Group-stage ranking below |
-| **13 – 16** | The 4 group runners-up | Group-stage ranking below |
+| Seeds (24 teams) | Seeds (16 teams) | Teams | Ordered by |
+|------------------|------------------|-------|------------|
+| **1 – 8** | **1 – 8** | The 8 Playoff bye teams (top 8 pre-season seeds, who skip the Group Stage) | Pre-season seed order |
+| **9 – 12** | **9 – 10** | The group winners | Group-stage ranking below |
+| **13 – 16** | **11 – 12** | The group runners-up | Group-stage ranking below |
 
 **Every group winner is seeded above every runner-up.** A runner-up with a better record than a group winner still gets the lower seed.
 
@@ -207,15 +210,17 @@ Head-to-head is not used here — it decides standings *inside* a group (see Adv
 
 ### The bracket
 
-- Standard pairing, so the top seed plays the bottom seed: **1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9**
-- Every UB Round of 16 match is a Playoff bye team against a group qualifier
+- Standard pairing, so the top seed plays the bottom seed
+- **24 teams:** UB Round of 16 is **1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9**
+- **16 teams:** UB Round 1 is **5 v 12, 6 v 11, 7 v 10, 8 v 9**; seeds 1–4 skip it and meet the winners in the UB Quarterfinals (1 v 8/9 winner, 2 v 7/10, 3 v 6/11, 4 v 5/12)
+- Every opening match is a Playoff bye team against a group qualifier
 - Two teams from the **same group** are placed in **opposite halves** of the bracket. They cannot meet again before the UB Final
 - If the standard pairing would put a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that fixes it, and the swap is noted on the published bracket
 - Grand Final is **BO5 with no bracket reset**; the Upper Bracket champion starts 1–0
 
 ### Publication
 
-Final standings, seeds and the bracket are published on the **Buffer Day, Friday, January 15, 2027**, when no matches are played. The UB Round of 16 window opens on Saturday, January 16. Once published, seeds and the bracket are final.
+Final standings, seeds and the bracket are published on the **Buffer Day, Friday, January 15, 2027**, when no matches are played. The Playoffs open on Saturday, January 16. Once published, seeds and the bracket are final.
 
 Full detail is in [Rules.md, Section 2.5](Rules.md#25-playoff-seeding).
 
@@ -250,7 +255,7 @@ The VRS (Valve Regional Standings) leaderboard is the official ranking system us
 
 ### Prize Pool
 
-The Europe Season 1 prize pool is **$5,000 USD**, paid $3,000 / $1,500 / $500 across the top three. See [Prize Pool](README.md#prize-pool).
+The Europe Season 1 prize pool is set by the field size — **$3,000 USD** at 16 teams ($1,800 / $900 / $300) or **$5,000 USD** at 24 teams ($3,000 / $1,500 / $500), locked in when registration closes. See [Prize Pool](README.md#prize-pool).
 
 ### Team Status Updates
 

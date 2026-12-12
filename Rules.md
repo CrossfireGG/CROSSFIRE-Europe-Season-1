@@ -70,11 +70,16 @@
   * 1.1.1.2 A registration submitted outside `📖┃eu-season-1-info` is not valid and does not hold a slot.
 * 1.1.2 Crossfire GG Europe Season 1 is a VRS Enabled event (VRS not guaranteed; see Section 2.1.1). Registration opens **December 25, 2026, 8:00 PM CET**. Eligible European teams may register through `📖┃eu-season-1-info` in the official Discord until all 24 slots are filled, and no later than **January 6, 2027, 8:00 PM CET**.
 * 1.1.3 Entry fee is **$250 per team**. **No refunds.** Entry fees are non-refundable for any reason, including withdrawal, disqualification, removal, or failure to play any match.
-* 1.1.4 Payment is **due immediately after registration submission** via the official payment method. Teams failing to pay the entry fee may be removed from the tournament.
+* 1.1.4 For slots 1–16, payment is **due immediately after registration submission** via the official payment method. For slots 17–24, payment is due only once all 24 slots are filled; see Section 1.1.6. Teams failing to pay the entry fee may be removed from the tournament.
 * 1.1.5 Upon registration completion, ownership of the team slot is assigned to the designated team captain.
-* 1.1.6 **Field Size.** Europe Season 1 is played with **24 teams**: 8 Playoff bye teams and 16 Group Stage teams in 4 groups of 4.
-  * 1.1.6.1 Slots are filled in the order teams complete registration **and** payment. Once all 24 slots are filled, further teams may join a **reserve list** without paying the entry fee. Reserve teams pay the entry fee only when they are brought in. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published.
-  * 1.1.6.2 If fewer than 24 teams complete registration and payment, Crossfire administration will announce the adjusted format before Group Stage Round 1.
+* 1.1.6 **Field Size.** Europe Season 1 is played at exactly one of two field sizes — **16 teams** or **24 teams**. There is no field size in between.
+  * 1.1.6.1 **Slots 1–16** are filled in the order teams complete registration **and** payment.
+  * 1.1.6.2 **Slots 17–24:** teams that register after the first 16 are placed, in registration order, on the **24-team list**. They are not counted toward the field and do not pay until all 24 slots are filled.
+  * 1.1.6.3 When the 24th team registers, the field becomes **24 teams**: 8 Playoff bye teams and 16 Group Stage teams in 4 groups of 4. Every team on the 24-team list must then pay the entry fee within **24 hours**. A team that does not pay loses its slot to the next team in line.
+  * 1.1.6.4 If 24 is not reached by the registration deadline, the field is set at **16 teams**: 8 Playoff bye teams and 8 Group Stage teams in 2 groups of 4. Teams on the 24-team list do not play and owe nothing.
+  * 1.1.6.5 Once the field is full, further teams may join a **reserve list** without paying the entry fee. Reserve teams are brought in, in order, to replace withdrawals before the group draw is published, and pay the entry fee only when they are brought in.
+  * 1.1.6.6 If fewer than 16 teams complete registration and payment, Crossfire administration will announce the format and prize pool before Group Stage Round 1.
+  * 1.1.6.7 The field size, the group format and the prize pool are locked in and announced when registration closes.
 
 ### 1.2 Roster Submission Guidelines
 
@@ -116,24 +121,24 @@
 ### 2.1 Tournament Overview
 
 * 2.1.1 **Tournament Type:** Tier 2, **VRS Enabled (not guaranteed)**. Europe Season 1 is set up to meet Valve Regional Standings (VRS) requirements, but whether its results count toward VRS is decided by Valve and is not guaranteed. VRS-based seeding (Section 2.4) applies either way.
-* 2.1.2 **Total Teams:** **24** — 16 Group Stage teams + 8 top-seeded teams receiving a Playoff bye. All via open registration, not invitation.
-* 2.1.3 **Total Matches:** **54** — 24 in the Group Stage and 30 in the Playoffs.
-* 2.1.4 **Prize Pool:** **$5,000 USD**; see Section 9.1.
+* 2.1.2 **Total Teams:** Either **16** or **24**, with nothing in between; see Section 1.1.6. At 24 teams: 16 Group Stage + 8 top-seeded teams receiving a Playoff bye. At 16 teams: 8 Group Stage + the same 8 Playoff bye teams. All via open registration, not invitation.
+* 2.1.3 **Total Matches:** **54** at 24 teams (24 Group Stage + 30 Playoff), **34** at 16 teams (12 Group Stage + 22 Playoff).
+* 2.1.4 **Prize Pool:** Set by the field size — **$3,000 USD** at 16 teams, **$5,000 USD** at 24 teams; see Section 9.1.
 * 2.1.5 **Platform:** All matches hosted on FACEIT.
 * 2.1.6 **Server Region:** Europe.
 
 ### 2.2 Group Stage
 
-* 2.2.1 **Format:** **4 Groups × 4 Teams** (16 teams in group stage). Seeds 9–24 play the Group Stage; seeds 1–8 bye to the Playoffs and are not placed in a group.
+* 2.2.1 **Format:** Set by the field size — **4 Groups × 4 Teams** (seeds 9–24) at 24 teams, or **2 Groups × 4 Teams** (seeds 9–16) at 16 teams. Seeds 1–8 bye to the Playoffs and are not placed in a group.
 * 2.2.2 **Match Type:** Round-Robin, Best-of-3 (BO3). Each team plays **three** matches (three rounds, no byes).
 * 2.2.3 **Duration:** Saturday, January 9 – Thursday, January 14, 2027.
 * 2.2.4 **Open Scheduling:** Every round has a two-day window. Teams may play at any agreed time inside the window. If the two teams cannot agree on a time, the match is played on the **default day — day 2 of the window** — at the default match time of 8:00 PM CET.
 
-  | Round | Window | Default Day (8:00 PM CET) | Matches |
+  | Round | Window | Default Day (8:00 PM CET) | Matches (24 / 16 teams) |
   |-------|--------|-------------|---------|
-  | Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 |
-  | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 |
-  | Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 |
+  | Round 1 | Saturday, January 9 – Sunday, January 10 | Sunday, January 10 | 8 / 4 |
+  | Round 2 | Monday, January 11 – Tuesday, January 12 | Tuesday, January 12 | 8 / 4 |
+  | Round 3 | Wednesday, January 13 – Thursday, January 14 | Thursday, January 14 | 8 / 4 |
 
 * 2.2.5 **Round-Robin Rotation:** Groups contain four teams, so every team plays in all three rounds. The rotation below is applied to each group's four seed positions:
 
@@ -145,39 +150,61 @@
 
 * 2.2.6 **Completion Deadline:** Every group match must be finished by the end of **Thursday, January 14, 2027**. A match that cannot be played inside its own round window may be moved to any later date inside the Group Stage window with admin approval, up to that deadline.
 * 2.2.7 **Buffer Day:** **Friday, January 15, 2027** is a no-game day between the Group Stage and the Playoffs. No group or Playoff matches are played on this date, and group matches may not be moved onto it. Final standings, Playoff seeds and the bracket are published on this day; see Section 2.5.
-* 2.2.8 **Advancement:** Top 2 teams from each group advance to Playoffs (8 teams).
+* 2.2.8 **Advancement:** Top 2 teams from each group advance to Playoffs — 8 teams at 24 teams, 4 teams at 16 teams.
 * 2.2.9 **Tiebreakers:** Head-to-Head result between tied teams is the **primary tiebreaker**, followed by round differential / other standard metrics. This decides standings **inside a group**, including which team finishes first and which finishes second. Seed order **across groups** is set separately by Section 2.5.
 
 ### 2.3 Playoff Stage
 
-* 2.3.1 **Format:** 16-Team Double Elimination Bracket.
-* 2.3.2 **Composition:** 8 teams qualified from the Group Stage (top 2 per group) + 8 top-seeded teams that received a Playoff bye.
+* 2.3.1 **Format:** **16-Team Double Elimination** at 24 teams, **12-Team Double Elimination** at 16 teams.
+* 2.3.2 **Composition:** The 8 top-seeded teams that received a Playoff bye + the top 2 from each group (8 qualifiers at 24 teams, 4 qualifiers at 16 teams).
 * 2.3.3 **Match Type:** Best-of-3 (BO3) for all playoff matches, Grand Final Best-of-5 (BO5).
-* 2.3.4 **Duration:** January 16 – January 31, 2027.
+* 2.3.4 **Duration:** January 16 – January 31, 2027, at either field size.
 * 2.3.5 **Grand Final:** There is **no bracket reset**. The Upper Bracket champion begins the Grand Final with a 1-0 map advantage; see Section 3.4.
 * 2.3.6 Each playoff match is played on its **default day at 8:00 PM CET** unless both teams agree on another time inside the round window. Single-day rounds are played at 8:00 PM CET unless both teams agree on another time that day. Reschedules inside the window require admin approval.
 * 2.3.7 **Roster note:** Teams may make a maximum of **2 substitute roster changes total** during Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval; see Sections 1.3.5 and 1.4.1. Using an already registered substitute does not count toward this limit. Teams must field at least three players from their applicable fixed five-player reference roster for the entirety of every match.
-* 2.3.8 **UB Final Early Option:** The UB Final may be moved forward to **Thursday, January 28, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
-* 2.3.9 **Playoff Schedule:** All dates are 2027. Every round through LB Round 4 has a two- or three-day window that defaults to day 2. Finals weekend (January 29 – 31) is played on fixed single days.
+* 2.3.8 **UB Final Early Option:** At either field size, the UB Final may be moved forward to **Thursday, January 28, 2027**, the Thursday before Finals weekend, if both teams agree and admins approve. No other Finals-weekend match may be moved.
+* 2.3.9 **Playoff Schedule:** All dates are 2027. Every round before Finals weekend has a two- or three-day window that defaults to day 2. Finals weekend (January 29 – 31) is played on fixed single days.
+  * 2.3.9.1 **24 teams — 16-team bracket:**
 
-  | Round | Window | Default Day (8:00 PM CET) |
-  |-------|--------|-------------|
-  | UB Round of 16 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
-  | UB Quarterfinals + LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
-  | UB Semifinals + LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
-  | LB Round 3 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
-  | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
-  | UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
-  | LB Final | **Saturday, January 30** | Saturday, January 30 |
-  | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
+    | Round | Window | Default Day (8:00 PM CET) |
+    |-------|--------|-------------|
+    | UB Round of 16 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
+    | UB Quarterfinals + LB Round 1 | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+    | UB Semifinals + LB Round 2 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+    | LB Round 3 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
+    | LB Round 4 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
+    | UB Final + LB Round 5 | **Friday, January 29** | Friday, January 29 |
+    | LB Final | **Saturday, January 30** | Saturday, January 30 |
+    | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
 
-* 2.3.10 **Bracket Flow:**
+  * 2.3.9.2 **16 teams — 12-team bracket:**
+
+    | Round | Window | Default Day (8:00 PM CET) |
+    |-------|--------|-------------|
+    | UB Round 1 | Saturday, January 16 – Sunday, January 17 | Sunday, January 17 |
+    | UB Quarterfinals | Monday, January 18 – Wednesday, January 20 | Tuesday, January 19 |
+    | UB Semifinals + LB Round 1 | Thursday, January 21 – Saturday, January 23 | Friday, January 22 |
+    | LB Round 2 | Sunday, January 24 – Tuesday, January 26 | Monday, January 25 |
+    | LB Round 3 | Wednesday, January 27 – Thursday, January 28 | Thursday, January 28 |
+    | UB Final + LB Round 4 | **Friday, January 29** | Friday, January 29 |
+    | LB Final | **Saturday, January 30** | Saturday, January 30 |
+    | Grand Final (BO5) | **Sunday, January 31** | Sunday, January 31 |
+
+* 2.3.10 **Bracket Flow — 16-team bracket (24 teams):**
   * UB Round of 16 losers (8) play **LB Round 1**.
   * LB Round 1 winners (4) play the UB Quarterfinal losers (4) in **LB Round 2**.
   * LB Round 2 winners (4) play each other in **LB Round 3**.
   * LB Round 3 winners (2) play the UB Semifinal losers (2) in **LB Round 4**.
   * LB Round 4 winners (2) play each other in **LB Round 5**.
   * The LB Round 5 winner plays the UB Final loser in the **LB Final**.
+  * The LB Final winner plays the UB Final winner in the **Grand Final**.
+* 2.3.11 **Bracket Flow — 12-team bracket (16 teams):**
+  * Seeds 5–12 play **UB Round 1**. Seeds 1–4 skip UB Round 1 and start in the **UB Quarterfinals** against the UB Round 1 winners.
+  * UB Round 1 losers (4) play the UB Quarterfinal losers (4) in **LB Round 1**.
+  * LB Round 1 winners (4) play each other in **LB Round 2**.
+  * LB Round 2 winners (2) play the UB Semifinal losers (2) in **LB Round 3**.
+  * LB Round 3 winners (2) play each other in **LB Round 4**.
+  * The LB Round 4 winner plays the UB Final loser in the **LB Final**.
   * The LB Final winner plays the UB Final winner in the **Grand Final**.
 
 ### 2.4 Seeding and VRS
@@ -189,17 +216,17 @@
   2. Remaining teams seeded by their European ESEA League division in the following order: **ECL > Advanced > Main > Intermediate > Open > New Team**.
   3. Within the same division, teams will be ordered by their league win/loss record. Where teams have played different numbers of matches, win percentage will be used.
   4. Ties or teams without a comparable league record will be evaluated using documented competitive results. The basis for any such seeding decision will be published with the final seeding list.
-* 2.4.3 Seeds 9–24 are distributed across the 4 groups using a snake-seeding pattern (Group A→D, then D→A, and so on), so each group draws one team from each seeding band: **Group A** — seeds 9, 16, 17, 24; **Group B** — 10, 15, 18, 23; **Group C** — 11, 14, 19, 22; **Group D** — 12, 13, 20, 21. Within each group, the best-seeded team takes position 1 and the worst-seeded takes position 4.
+* 2.4.3 The Group Stage seeds are distributed across the groups using a snake-seeding pattern, so each group draws one team from each seeding band. **24 teams (Group A→D, then D→A):** **Group A** — seeds 9, 16, 17, 24; **Group B** — 10, 15, 18, 23; **Group C** — 11, 14, 19, 22; **Group D** — 12, 13, 20, 21. **16 teams (Group A→B, then B→A):** **Group A** — seeds 9, 12, 13, 16; **Group B** — 10, 11, 14, 15. Within each group, the best-seeded team takes position 1 and the worst-seeded takes position 4.
 * 2.4.4 Final seeding list will be publicly posted before Group Stage Round 1 begins.
 * 2.4.5 **Pre-season seed** means a team's position on the Section 2.4 seeding list as published before Group Stage Round 1. It is used for the group draw and as the final tiebreaker for Playoff seeding in Section 2.5.
 
 ### 2.5 Playoff Seeding
 
-* 2.5.1 **Playoff Field:** 16 teams — the 8 Playoff bye teams, the 4 group winners, and the 4 group runners-up. Playoff seeds determine the UB Round of 16 pairings.
+* 2.5.1 **Playoff Field:** The 8 Playoff bye teams plus every group winner and runner-up — 16 teams at a 24-team field, 12 teams at a 16-team field. Playoff seeds determine the opening Playoff pairings.
 * 2.5.2 **Seed Bands:**
   1. **Seeds 1–8:** the 8 Playoff bye teams, ordered by pre-season seed (Section 2.4.5).
-  2. **Seeds 9–12:** the 4 group winners.
-  3. **Seeds 13–16:** the 4 group runners-up.
+  2. **Group winners:** seeds 9–12 at 24 teams, seeds 9–10 at 16 teams.
+  3. **Group runners-up:** seeds 13–16 at 24 teams, seeds 11–12 at 16 teams.
 * 2.5.3 Every group winner is seeded above every group runner-up. A runner-up with a better group-stage record than a group winner still receives the lower seed.
 * 2.5.4 **Ordering within a band:** Group winners are ranked against the other group winners, and runners-up against the other runners-up, using the following order:
   1. Match wins.
@@ -208,9 +235,12 @@
   4. Rounds won.
   5. Pre-season seed (Section 2.4.5).
   * 2.5.4.1 The head-to-head tiebreaker in Section 2.2.9 decides **group standings** — which team finishes first and which finishes second in its own group. The order above decides **Playoff seed order across groups**, where teams have no head-to-head result against one another.
-* 2.5.5 **Bracket:** Standard pairing, top seed against bottom seed — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9. Every UB Round of 16 match is a Playoff bye team against a group qualifier.
+* 2.5.5 **Bracket:** Standard pairing, top seed against bottom seed.
+  * 2.5.5.1 **24 teams:** UB Round of 16 — 1 v 16, 2 v 15, 3 v 14, 4 v 13, 5 v 12, 6 v 11, 7 v 10, 8 v 9.
+  * 2.5.5.2 **16 teams:** UB Round 1 — 5 v 12, 6 v 11, 7 v 10, 8 v 9. UB Quarterfinals — 1 v winner of 8 v 9, 2 v winner of 7 v 10, 3 v winner of 6 v 11, 4 v winner of 5 v 12.
+  * 2.5.5.3 At either size, every opening match is a Playoff bye team against a group qualifier.
 * 2.5.6 **Group Separation:** Two teams from the same group are placed in **opposite halves** of the bracket, so they cannot meet again before the UB Final. If the standard pairing in 2.5.5 would place a group winner and its own group's runner-up in the same half, that runner-up is swapped with the nearest runner-up seed that resolves the conflict, and the swap is noted on the published bracket.
-* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published on the Buffer Day, Friday, January 15, 2027, before the UB Round of 16 window opens on Saturday, January 16, 2027.
+* 2.5.7 **Publication:** Final group standings, Playoff seeds and the bracket are published on the Buffer Day, Friday, January 15, 2027, before the Playoffs open on Saturday, January 16, 2027.
 * 2.5.8 Once published, Playoff seeds and the bracket are final. Later disqualifications or withdrawals do not re-seed the bracket.
 
 ---
@@ -435,15 +465,14 @@
 
 ### 9.1 Prize Pool
 
-* 9.1.1 **The Europe Season 1 prize pool is $5,000 USD**, paid across three placements.
+* 9.1.1 **The Europe Season 1 prize pool is set by the field size** (Section 1.1.6). It is locked in when registration closes and is announced before Group Stage Round 1.
 
-  | Placement | Payout |
-  |-----------|--------|
-  | 1st | **$3,000** |
-  | 2nd | $1,500 |
-  | 3rd | $500 |
-  | **Total** | **$5,000** |
+  | Field | Prize Pool | 1st | 2nd | 3rd |
+  |-------|-----------|-----|-----|-----|
+  | **16 teams** | **$3,000 USD** | **$1,800** | $900 | $300 |
+  | **24 teams** | **$5,000 USD** | **$3,000** | $1,500 | $500 |
 
+  * 9.1.1.1 There is no prize pool between the two. The **$5,000** pool requires a complete **24-team** field; a 16-team field pays **$3,000**.
 * 9.1.2 The prize pool does not decrease after it is announced. Teams that are later disqualified, removed, or that withdraw do not reduce the announced prize pool.
 * 9.1.3 Final prize distribution will be published with the final brackets.
 
@@ -462,16 +491,16 @@
 ## 10. Frequently Asked Questions
 
 **Q: How big is Europe Season 1 and how does the format work?**  
-A: **24 teams.** The top 8 VRS-seeded teams bye directly to the Playoffs. The other 16 are drawn into **4 groups of 4** and play three BO3 rounds, with no byes. The top 2 from each group (8 teams) advance and join the 8 bye teams in a **16-team double-elimination bracket**, with a BO5 Grand Final and no bracket reset; see Section 2.
+A: Either **16 or 24 teams**, with nothing in between. The top 8 VRS-seeded teams bye directly to the Playoffs at either size. At **24 teams** the other 16 are drawn into **4 groups of 4**, and the top 2 from each group (8 teams) join the byes in a **16-team double-elimination bracket**. At **16 teams** the other 8 are drawn into **2 groups of 4**, and the top 2 from each group (4 teams) join the byes in a **12-team double-elimination bracket**. Groups play three BO3 rounds with no byes. The Grand Final is BO5 with no bracket reset; see Sections 1.1.6 and 2.
 
 **Q: How are the groups drawn?**  
-A: Seeds 9–24 are snake-seeded into four groups, so each group gets one team from each seeding band: Group A — seeds 9, 16, 17, 24; Group B — 10, 15, 18, 23; Group C — 11, 14, 19, 22; Group D — 12, 13, 20, 21. Inside a group you play every other team once; see Sections 2.2.5 and 2.4.3.
+A: The Group Stage seeds are snake-seeded into the groups, so each group gets one team from each seeding band. At 24 teams: Group A — seeds 9, 16, 17, 24; Group B — 10, 15, 18, 23; Group C — 11, 14, 19, 22; Group D — 12, 13, 20, 21. At 16 teams: Group A — seeds 9, 12, 13, 16; Group B — 10, 11, 14, 15. Inside a group you play every other team once; see Sections 2.2.5 and 2.4.3.
 
 **Q: When do we have to play our matches?**  
 A: Group rounds have two-day windows (Jan 9–10, Jan 11–12, Jan 13–14), and Playoff rounds have two- or three-day windows up to LB Round 4. Play any time you and your opponent agree on inside it. If you cannot agree, the match is played on **day 2** of the window at **8:00 PM CET** (Jan 10, Jan 12 and Jan 14 in the Group Stage). Everything in the Group Stage must be done by the end of **January 14**. Finals weekend, January 29 – 31, is played on fixed days; see Sections 2.2.4, 2.3.9 and 4.1.
 
 **Q: How big is the prize pool?**  
-A: **$5,000 USD**, paid to the top three — $3,000 / $1,500 / $500. It does not go down if teams withdraw or are disqualified; see Section 9.1.
+A: It is set by the field size. A **16-team** field pays **$3,000** — $1,800 / $900 / $300. A **24-team** field pays **$5,000** — $3,000 / $1,500 / $500. The pool locks in when registration closes and does not go down if teams withdraw or are disqualified; see Section 9.1.
 
 **Q: Will Europe Season 1 count toward VRS?**  
 A: The event is VRS Enabled, but VRS is **not guaranteed**. It is set up to meet Valve's VRS requirements, and Valve decides whether its results count. VRS-based seeding applies either way; see Section 2.1.1.
@@ -492,13 +521,13 @@ A: By European league division in the order **ECL > Advanced > Main > Intermedia
 A: The veto must start **30 minutes before** the scheduled match time. If your team is not there, maps are banned and picked at random on your behalf; see Section 3.4.2.
 
 **Q: How do we sign up?**  
-A: Join the official Crossfire GG Discord at [discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster, pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete — then request your team role in `🙋┃role-request`; see Section 1.1.1.
+A: Join the official Crossfire GG Discord at [discord.gg/cS7w3HVzGh](https://discord.gg/cS7w3HVzGh) and go to **`📖┃eu-season-1-info`**. The registration form and the entry-fee payment method are posted in that channel, and there is no other way to enter. Submit the form with your full roster. Teams in the first 16 slots pay the **$250** entry fee right away — a slot is only held once registration and payment are both complete. Teams 17–24 go on the 24-team list and pay only once all 24 slots are filled. Then request your team role in `🙋┃role-request`; see Section 1.1.1.
 
 **Q: Can we get a refund on the entry fee?**  
-A: No. Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal. Teams on the reserve list do not pay unless they are brought in; see Sections 1.1.3 and 1.1.6.1.
+A: No. Entry fees are non-refundable for any reason, including withdrawal, disqualification or removal. Teams on the 24-team list do not pay unless all 24 slots fill, and teams on the reserve list do not pay unless they are brought in; see Sections 1.1.3 and 1.1.6.
 
 **Q: When does registration open and close?**  
-A: It opens **December 25, 2026 at 8:00 PM CET** and closes **January 6, 2027, 8:00 PM CET**, or earlier if all 24 slots fill first. Seeding and the group draws are published before Round 1 opens on January 9.
+A: It opens **December 25, 2026 at 8:00 PM CET** and closes **January 6, 2027, 8:00 PM CET**, or earlier if all 24 slots fill first. The field size (16 or 24) and the prize pool are locked in at that point, and seeding and the group draws are published before Round 1 opens on January 9.
 
 **Q: How late can we ask for a reschedule?**  
 A: No later than **five hours before** the scheduled match start time. Requests inside that five-hour window are not permitted; see Section 4.2.4.
@@ -507,10 +536,10 @@ A: No later than **five hours before** the scheduled match start time. Requests 
 A: Yes. The UB Final may be moved forward to **Thursday, January 28** if both teams agree and admins approve. Otherwise it is played on Friday, January 29; see Section 2.3.8.
 
 **Q: How are Playoff seeds decided?**  
-A: The 8 bye teams take seeds 1–8 in pre-season seed order. The 4 group winners take seeds 9–12 and the 4 runners-up take seeds 13–16, so every group winner is seeded above every runner-up. Inside each band, teams are ranked by match wins, then map difference, then round difference, then rounds won, then pre-season seed. The bracket is standard (1 v 16, 2 v 15, and so on), and two teams from the same group are split into opposite halves so they cannot meet again before the UB Final; see Section 2.5.
+A: The 8 bye teams take seeds 1–8 in pre-season seed order. Group winners come next (9–12 at 24 teams, 9–10 at 16 teams), then runners-up (13–16 at 24 teams, 11–12 at 16 teams), so every group winner is seeded above every runner-up. Inside each band, teams are ranked by match wins, then map difference, then round difference, then rounds won, then pre-season seed. The bracket is standard, top seed against bottom seed, and two teams from the same group are split into opposite halves so they cannot meet again before the UB Final; see Section 2.5.
 
 **Q: When are the Playoff bracket and seeds published?**  
-A: On the Buffer Day, Friday, January 15, the day after the Group Stage ends. No matches are played that day. The UB Round of 16 window opens on Saturday, January 16.
+A: On the Buffer Day, Friday, January 15, the day after the Group Stage ends. No matches are played that day. The Playoffs open on Saturday, January 16.
 
 **Q: Can we change our substitutes during Playoffs?**  
 A: Yes. Teams may make a maximum of **2 substitute roster changes total** across the Playoffs, limited to the **Sub 1 / Sub 2 slots** and subject to admin approval. Each replacement of one player counts as one change. Every lineup must still satisfy the applicable three-of-five requirement.
